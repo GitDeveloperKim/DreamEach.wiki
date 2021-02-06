@@ -1,8 +1,10 @@
 # 버블 정렬 (Bubble Sort)
 
 # 선택 정렬 (Selection Sort)
+https://terms.naver.com/entry.nhn?docId=2270435&cid=51173&categoryId=51173
 
 # 삽입 정렬 (Insertion Sort) 
+https://terms.naver.com/entry.nhn?docId=2270436&cid=51173&categoryId=51173
 
 # 계수 정렬 (Counting Sort) 
 
