@@ -1,1 +1,3 @@
-# 연결리스트 (Linked list)
+## 연결 리스트 (Linked list)
+
+## 이중연결 리스트
