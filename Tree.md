@@ -3,3 +3,4 @@
 * 자식 노드 : N+1, N+2
 * 자식 노드 -> 부모노드 : N/2 
 ## 세그먼트 트리 (Segment Tree)
+백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
