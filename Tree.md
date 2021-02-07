@@ -50,6 +50,6 @@ static void update (int node, int start, int end, int index, long diff) {
 	}
 }
 </code>
-<pre>
+</pre>
 
 ### Fenwick Tree
