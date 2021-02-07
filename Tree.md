@@ -54,3 +54,4 @@ static void update (int node, int start, int end, int index, long diff) {
 </pre>
 
 ### Fenwick Tree
+백준 이론 설명 [click](https://www.acmicpc.net/blog/view/21)
