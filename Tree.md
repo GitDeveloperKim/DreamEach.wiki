@@ -9,7 +9,15 @@
 
 <pre>
 <code>
-System.out.println("안먹히나");
+static long init (int node, int start, int end) {
+	if (start == end) {
+		// leaf node
+		return tree[node] = array[start];
+	} else {
+		// not leaf node
+		return tree[node] = init (node*2, start, (start+end)/2) + init (node*2+1, (start+end)/2+1, end);	// init left child node and right child node 
+	}
+}
 </code>
 </pre>
 ___
