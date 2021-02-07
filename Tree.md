@@ -6,7 +6,7 @@
 * 필요한 노드의 개수 2*N-1 
 ## 세그먼트 트리 (Segment Tree)
 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
-''' c++
+'''
 // a: 배열 a
 // tree: 세그먼트 트리
 // node: 세그먼트 트리 노드 번호
