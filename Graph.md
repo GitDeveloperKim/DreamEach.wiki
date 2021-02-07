@@ -5,12 +5,12 @@
 * 인접 리스트 (Adjacent List)
 * 간선의 배열 
 
-## 깊이 우선탐색 (DFS) 
+## 최단 경로
+* 깊이 우선탐색 (DFS) 
+* 너비 우선탐색 (BFS) 
 
-## 너비 우선탐색 (BFS) 
-
-## Prime
-
-## Kruskal
+## 최소비용신장트리 (MST: Minimum Spanning Tree)
+* Prime
+* Kruskal
 
 ## 다익스트라 알고리즘 (Dijkstra)
