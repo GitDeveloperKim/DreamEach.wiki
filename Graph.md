@@ -5,6 +5,9 @@
 * 인접 리스트 (Adjacent List)
 * 간선의 배열 
 
+## 위상정렬 (Topological Sort)
+위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
+
 ## 탐색
 * 깊이 우선탐색 (DFS) 
 * 너비 우선탐색 (BFS) 
