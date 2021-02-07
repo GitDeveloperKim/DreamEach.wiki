@@ -12,5 +12,3 @@
 
 ## 퀵 정렬 (Quick Sort)
 
-## 위상정렬 (Topological Sort)
-위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
