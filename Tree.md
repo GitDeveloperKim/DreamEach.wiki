@@ -7,6 +7,7 @@
 ## 세그먼트 트리 (Segment Tree)
 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
 
+세그먼트 트리 생성 수도코드
 <pre>
 <code>
 static long init (int node, int start, int end) {
@@ -20,5 +21,33 @@ static long init (int node, int start, int end) {
 }
 </code>
 </pre>
+구간합 구하기 수도코드 
+<pre>
+<code>
+static long sum (int node, int start, int end, int left, int right) {
+	if (left > end || right < start) {
+		return 0;
+	} 
+	if (left <= start && end <= right) {
+		return tree[node];
+	}
+	return sum (node*2, start, (start+end)/2, left, right) + sum (node*2+1, (start+end)/2+1, end, left, right);		
+}
+</code>
+</pre>
+세그먼트 트리 업데이트 수도코드
+<pre>
+<code>
+static void update (int node, int start, int end, int index, long diff) {
+	if (index < start || index > end) 
+		return;
+	tree[node] += diff;	
+	if (start != end) {
+		update (node*2, start, (start+end)/2, index, diff);
+		update (node*2+1, (start+end)/2+1, end, index, diff);
+	}
+}
+</code>
+<pre>
 ___
 문제풀이 [백준2042](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/baekjoon2042/Main.java)
