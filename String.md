@@ -9,3 +9,4 @@
 ## 트라이 Trie
 
 ## 허프만 코드 (Huffman Code)
+네이버 정리 [click](https://terms.naver.com/entry.nhn?docId=2270341&cid=51173&categoryId=51173)
