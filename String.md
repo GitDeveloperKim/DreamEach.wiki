@@ -4,4 +4,8 @@
 
 ## KMP 
 
+## 보이어 무어 
+
 ## 트라이 Trie
+
+## 허프만 코드 (Huffman Code)
