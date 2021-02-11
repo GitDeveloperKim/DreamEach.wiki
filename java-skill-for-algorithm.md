@@ -1,2 +1,28 @@
 ## 자바 우선순위 큐 (힙) 
+### 낮은 숫자부터 큰숫자로 오름차순으로 정렬
+### Collections.serverOrder 를 이용하여 변경 
+### peek() : top이 가리키는 데이터, 우선순위가 가장 높은 데이터 
+### poll() : 값을 반환하여 삭제
+### offer(), add() : 값을 입력한다 
+<pre><code>
+package Practice;
 
+import java.util.PriorityQueue;
+
+public class Practice_20191110 {
+
+	public static void main(String[] args) {
+		PriorityQueue<Integer> heap = new PriorityQueue<Integer>();
+		
+		heap.add(5);
+		heap.add(4);
+		heap.add(3);
+		heap.add(2);
+		heap.add(1);
+		
+		System.out.println("heap.poll()="+heap.poll());
+	}
+
+}
+</code></pre>
+출처 [click](https://blog.naver.com/pooojw/221703387961)
