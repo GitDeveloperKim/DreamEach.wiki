@@ -7,6 +7,7 @@
 * 트리의 높이 logN
 ### 문제풀이
 [백준 10815](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon10815/Main.java)
+[백준 5639](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/tree/baekjoon5639/Main.java)
 ## 세그먼트 트리 (Segment Tree)
 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
 ___
