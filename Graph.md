@@ -3,6 +3,7 @@
 ## 그래프 표현
 * 인접 행렬 (Adjacent Matrix)
 * 인접 리스트 (Adjacent List)
+* 인접 셋 (Adjacency Set)
 * 간선의 배열 
 
 ## 위상정렬 (Topological Sort)
