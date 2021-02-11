@@ -5,7 +5,7 @@
 * 자식 노드 -> 부모노드 : N/2
 * 필요한 노드의 개수 2*N-1 
 * 트리의 높이 logN
-### 문제풀이___
+** 문제풀이
 [백준 10815](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon10815/Main.java)
 ## 세그먼트 트리 (Segment Tree)
 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
