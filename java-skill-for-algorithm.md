@@ -1,3 +1,16 @@
+
+## input 
+* 입력 갯수가 주어지지 않았을 때 
+<pre><code>
+Scanner in = new Scanner (System.in);
+BufferedReader br = new BufferedReader (new InputStreamReader(System.in));
+String str = null;
+while ((str=br.readLine()) != null && str.length() != 0) {
+
+}
+
+</code></pre>
+
 ## 자바 우선순위 큐 (힙) 
 * 낮은 숫자부터 큰숫자로 오름차순으로 정렬
 * Collections.serverOrder(), Comparable() 를 이용하여 변경 
