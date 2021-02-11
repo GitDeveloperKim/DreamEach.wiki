@@ -1,4 +1,8 @@
 
+## 자주쓰는 변수명, 함수명 
+* from, to
+* src, dst
+
 ## input 
 * 입력 갯수가 주어지지 않았을 때 
 <pre><code>
