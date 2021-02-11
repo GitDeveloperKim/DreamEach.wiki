@@ -5,6 +5,7 @@
 
 ## input 
 * 입력 갯수가 주어지지 않았을 때 
+* [참고](https://www.acmicpc.net/board/view/6682)
 * [백준 5639](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/tree/baekjoon5639/Main.java)
 <pre><code>
 Scanner in = new Scanner (System.in);
