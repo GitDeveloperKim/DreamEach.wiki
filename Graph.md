@@ -78,5 +78,52 @@ while (!q.empty()) {
 - 한 도시에서 다른 도시로 데이터를 보내거나 이동하는 가장 경제적인 방법 찾기 
 ### 간선의 가중치가 있는 그래프에서 두 정점 사이의 경로들 중에 간선의 가중치의 합이 최소인 경로
 - 다익스트라 (Dijkstra)
+<pre><code>
+// 가중치 그래프 init 
+mat = new ArrayList<ArrayList<int[]>>();		
+for (int i = 1 ; i <= n+1; i++) {
+	mat.add(new ArrayList<>());
+}
+
+// 선언부
+d = new int [n+1];      // 각 노드에서 최단거리 가중치 저장 
+path = new int [300];	// 잡하장 개수 <= 200
+pq = new PriorityQueue<>((int [] a, int [] b)-> (a[1] > b[1])? 1: -1);	// 우선순위 큐 순서 교정 
+for (int i = 0; i < m; i++) {
+	int src = in.nextInt();
+	int dst = in.nextInt();
+	int value = in.nextInt();
+			
+	mat.get(src).add(new int[] {dst, value});	// 양방향 그래프임 
+	mat.get(dst).add(new int[] {src, value});	// 문제에서 "그 사이를 오가는데 필요한 시간" 
+}
+
+public static void dijkstra (int src) {
+
+    pq.add(new int[] {src, 0});	// 현재 위치 + 해당 위치에서 가중치, 0 에서 시작 
+		
+    for (int i = 1; i < n+1; i++) {
+	    d[i] = Integer.MAX_VALUE;	// 각 시발점마다 초기화 
+    }
+    d[src] = 0;	// 시작점 
+		
+    while (!pq.isEmpty()) {
+	    int [] node = pq.poll();	// 현재 시작점 
+	    int cur_node = node[0];
+	    int cur_dist = node[1];
+			
+	    for (int i = 0; i < mat.get(cur_node).size(); i++) {
+	    	    int next_node = mat.get(cur_node).get(i)[0];	//현재노드에서 다음 노드로 이동할때 cost
+		    int cost = mat.get(cur_node).get(i)[1];			//현재노드에서 다음 노드로 이동할때 cost
+		    if (d[next_node] > cost + cur_dist) {
+			d[next_node] = cost + cur_dist;				//최단거리 배열 업데이트 
+			path [next_node] = cur_node;				// 정답 출력을 위 next_node 최단거리를 위한 cur_node 인덱스 저장  
+			pq.add(new int[] {next_node, d[next_node]}); // 다음노드 큐에 넣기 
+		    }
+	    }
+    }
+}
+</code></pre>
+
 - 벨만-포드 (Bellman-Ford)
 ### 플로이드-워셜 (Floyd-Warshall)
