@@ -5,6 +5,26 @@
 * 인접 리스트 (Adjacent List)
 * 인접 셋 (Adjacency Set)
 * 간선의 배열 
+<pre><code>
+// declare
+public static ArrayList <ArrayList<Integer>> graph;
+
+// init
+graph = new ArrayList<ArrayList<Integer>>();
+
+// input 		
+for (int i = 0; i < N+1; i++) {
+	graph.add(new ArrayList<Integer>());
+}
+
+// adjacent list example
+for (int i = 0; i < M; i++) {
+	int []temp = new int[2];
+	temp[0] = in.nextInt();          // src
+	temp[1] = in.nextInt();          // dst
+	graph.get(temp[0]).add(temp[1]); // from src to dst
+}
+</code></pre>
 
 ## 위상정렬 (Topological Sort)
 위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
