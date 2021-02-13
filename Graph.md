@@ -78,6 +78,7 @@ while (!q.empty()) {
 - 한 도시에서 다른 도시로 데이터를 보내거나 이동하는 가장 경제적인 방법 찾기 
 ### 간선의 가중치가 있는 그래프에서 두 정점 사이의 경로들 중에 간선의 가중치의 합이 최소인 경로
 - 다익스트라 (Dijkstra)
+[나무위키 다익스트라 알고리즘](https://namu.wiki/w/%EB%8B%A4%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 <pre><code>
 // 가중치 그래프 init 
 mat = new ArrayList<ArrayList<int[]>>();		
