@@ -98,6 +98,7 @@ for (int i = 0; i < m; i++) {
 	mat.get(dst).add(new int[] {src, value});	// 문제에서 "그 사이를 오가는데 필요한 시간" 
 }
 
+// 다익스트라 알고리즘 
 public static void dijkstra (int src) {
 
     pq.add(new int[] {src, 0});	// 현재 위치 + 해당 위치에서 가중치, 0 에서 시작 
