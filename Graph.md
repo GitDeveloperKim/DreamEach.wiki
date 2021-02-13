@@ -8,6 +8,38 @@
 
 ## 위상정렬 (Topological Sort)
 위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
+<pre><code> 
+// input 
+for (int i = 0; i < M; i++) {
+	cin >> a;
+	cin >> b;
+	++indegree[b]; // 두번째 도착지 갯수를 저장해둔다
+	topology[a].push_back(b);  
+}
+// init 
+queue <int> q;
+
+for (int i = 1; i <= N; i++) {
+	if (indegree[i] == 0) {
+		q.push(i);					
+	}
+}
+
+// topology sort 
+while (!q.empty()) {
+	int temp = q.front();
+	q.pop();
+	cout << temp << " ";
+
+	for (int i = 0; i < topology[temp].size(); i++) {			
+		if (--indegree[topology[temp][i]] == 0) {
+			q.push(topology[temp][i]);
+		}			
+	}
+}
+</pre></code>
+* [백준 2252] (https://www.acmicpc.net/problem/2252)
+* [백준 1766] (https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/topologysort/baekjoon1766/Main.java)
 
 ## 탐색
 * 깊이 우선탐색 (DFS) 
