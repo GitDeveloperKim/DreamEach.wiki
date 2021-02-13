@@ -58,8 +58,8 @@ while (!q.empty()) {
 	}
 }
 </pre></code>
-* [백준 2252] (https://www.acmicpc.net/problem/2252)
-* [백준 1766] (https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/topologysort/baekjoon1766/Main.java)
+* [백준 2252](https://www.acmicpc.net/problem/2252)
+* [백준 1766](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/topologysort/baekjoon1766/Main.java)
 
 ## 탐색
 * 깊이 우선탐색 (DFS) 
