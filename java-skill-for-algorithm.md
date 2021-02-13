@@ -14,7 +14,6 @@ String str = null;
 while ((str=br.readLine()) != null && str.length() != 0) {
 
 }
-
 </code></pre>
 
 ## 자바 우선순위 큐 (힙) 
@@ -45,3 +44,7 @@ public class Practice_20191110 {
 }
 </code></pre>
 출처 [click](https://blog.naver.com/pooojw/221703387961)
+
+<pre><code>
+pq = new PriorityQueue<>((int [] a, int [] b)-> (a[1] > b[1])? 1: -1); // int배열 두번째 요소를 이용하여 오름차순으로 우선순위 큐 선언 
+</code></pre>
