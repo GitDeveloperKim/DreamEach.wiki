@@ -6,4 +6,4 @@
 
 ## 이중연결 리스트 (Doubly Linked List)
 
-## 힙 (Heap)
+## 힙 (Heap) + 우선순위 큐(Priority Queue)
