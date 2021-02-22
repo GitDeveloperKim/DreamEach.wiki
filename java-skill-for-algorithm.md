@@ -1,3 +1,7 @@
+## 람다, sorting
+<pre><code 
+Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);
+</code></pre>
 
 ## 자주쓰는 변수명, 함수명 
 * from, to
