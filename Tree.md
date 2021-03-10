@@ -28,6 +28,7 @@ static long init (int node, int start, int end) {
 </code>
 </pre>
 구간합 구하기 수도코드 
+left right 가 찾아야 하는 구간, start, end가 탐색 구간 
 <pre>
 <code>
 static long sum (int node, int start, int end, int left, int right) {
