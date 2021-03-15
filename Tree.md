@@ -5,6 +5,16 @@
 * 자식 노드 -> 부모노드 : N/2
 * 필요한 노드의 개수 2^h+1 -1 or 보통 4*N이면 커버 가능 (종만북) 
 * 트리의 높이 logN
+
+### LCA (lowest Common Acestor)
+필요 자료구조 
+* ArrayList<Integer> : 입력값 정점들의 정보 
+* parent[] : 나의 부모 정점 
+* depth[] : 나의 깊이 
+LCA 로직에서 부모를 바로위 하나씩 검색하지 않고 2^i 지수승으로 올라가면서 비교를 하면 속도가 좋아진다? 
+* sparse table 확인 필요
+[백준 3584](https://www.acmicpc.net/problem/3584)
+
 ### 문제풀이
 [백준 10815](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon10815/Main.java)
 [백준 5639](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/tree/baekjoon5639/Main.java)
