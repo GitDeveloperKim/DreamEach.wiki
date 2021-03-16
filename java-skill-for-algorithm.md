@@ -7,7 +7,7 @@ import java.io.InputStreamReader;
 import java.io.OutputStreamWriter;
 </code></pre>
 
-*BufferedReader 사용법 
+* BufferedReader 사용법 
 <pre><code>
 BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); //선언
 String s = br.readLine(); //String
@@ -23,7 +23,7 @@ int b = Integer.parseInt(st.nextToken()); //두번째 호출
 String array[] = s.split(" "); //공백마다 데이터 끊어서 배열에 넣음
 </code></pre>
 
-*BufferedWriter 사용법
+* BufferedWriter 사용법
 - BufferedWriter의 경우 버퍼를 잡아놓았기 때문에 반드시 flush() / close () 를 반드시 호출해 주어 뒤처리를 해주어야 한다. 
 - 자동 개행 기능이 없기 떄문에 개행을 해주어야 할 경우에는 \n를 통해 따로 처리해 주어야 한다.
 <pre><code>
