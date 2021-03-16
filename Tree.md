@@ -43,6 +43,48 @@ static int solve(int a, int a_depth, int b, int b_depth){
 </pre>
 출처 [click](https://hoho325.tistory.com/105)
 
+## Sparse tree + LCA (성능 개선) 
+<pre>
+<code>
+int find_lca(int a, int b) {
+    if (depth[a] < depth[b]) { // a가 더 깊은 노드가 되게
+        int temp = a;
+        a = b;
+        b = temp;
+    }
+
+    // a의 depth를 b에 맞춘다
+    int diff = depth[a] - depth[b];
+    int m = 0;
+    while (diff) {
+        if (diff & 1) {
+            a = parent[a][m];
+        }
+        m++;
+        diff /= 2;
+    }
+
+    int lca;
+
+    // a와 b가 같다면 그것이 lca
+    if (a == b) {
+        lca = a;
+    } else {
+        for (int k = 15; k >= 0; k--) {
+            if (parent[a][k] != parent[b][k]) {
+                a = parent[a][k];
+                b = parent[b][k];
+            }
+        }
+        lca = parent[a][0];
+    }
+
+    return lca;
+}
+</code>
+</pre>
+출처 [click](https://blog.naver.com/mym0404/222237545153)
+
 ### 문제풀이
 [백준 10815](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon10815/Main.java)
 [백준 5639](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/tree/baekjoon5639/Main.java)
