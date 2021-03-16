@@ -44,7 +44,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
 
 ## Sparse tree + LCA (성능 개선) 
 * LCA 로직에서 부모를 바로위 하나씩 검색하지 않고 2^i 지수승으로 올라가면서 비교를 하면 속도가 좋아진다? 
-* sparse table 확인 필요
+* sparse table 확인 필요 [click](https://onedaycoding.tistory.com/132)
 <pre>
 <code>
 int find_lca(int a, int b) {
