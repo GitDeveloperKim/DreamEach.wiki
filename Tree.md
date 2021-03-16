@@ -11,9 +11,8 @@
 * ArrayList<Integer> : 입력값 정점들의 정보 
 * parent[] : 나의 부모 정점 
 * depth[] : 나의 깊이 
-#### LCA 로직에서 부모를 바로위 하나씩 검색하지 않고 2^i 지수승으로 올라가면서 비교를 하면 속도가 좋아진다? 
-* sparse table 확인 필요
 * [백준 3584](https://www.acmicpc.net/problem/3584)
+
 <pre>
 <code>
 static int solve(int a, int a_depth, int b, int b_depth){
@@ -44,6 +43,8 @@ static int solve(int a, int a_depth, int b, int b_depth){
 * 출처 [click](https://hoho325.tistory.com/105)
 
 ## Sparse tree + LCA (성능 개선) 
+* LCA 로직에서 부모를 바로위 하나씩 검색하지 않고 2^i 지수승으로 올라가면서 비교를 하면 속도가 좋아진다? 
+* sparse table 확인 필요
 <pre>
 <code>
 int find_lca(int a, int b) {
