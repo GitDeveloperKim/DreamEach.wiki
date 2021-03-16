@@ -14,6 +14,33 @@
 #### LCA 로직에서 부모를 바로위 하나씩 검색하지 않고 2^i 지수승으로 올라가면서 비교를 하면 속도가 좋아진다? 
 * sparse table 확인 필요
 [백준 3584](https://www.acmicpc.net/problem/3584)
+<pre>
+<code>
+static int solve(int a, int a_depth, int b, int b_depth){
+        // 둘의 depth가 같아질 때까지 위로 올린다.
+        if(a_depth > b_depth){
+            while(a_depth != b_depth){
+                a_depth--;
+                a = parent[a];
+            }
+        }
+        else if(a_depth < b_depth){
+            while(a_depth != b_depth){
+                b_depth--;
+                b = parent[b];
+            }
+        }
+
+
+        while(a != b){
+            a = parent[a];
+            b = parent[b];
+        }
+
+        return a;
+    }
+</code>
+</pre>
 
 ### 문제풀이
 [백준 10815](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon10815/Main.java)
