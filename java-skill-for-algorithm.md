@@ -37,7 +37,7 @@ bw.close();   //스트림을 닫음
 
 ## 람다, sorting
 <pre><code>
-Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);
+Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
 </code></pre>
 
 ## 자주쓰는 변수명, 함수명 
