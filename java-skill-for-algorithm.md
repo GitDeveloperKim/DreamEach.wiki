@@ -84,15 +84,21 @@ import java.util.PriorityQueue;
 public class Practice_20191110 {
 
 	public static void main(String[] args) {
-		PriorityQueue<Integer> heap = new PriorityQueue<Integer>();
+		PriorityQueue<int[]> heap = new PriorityQueue<>(new Comparator<int[]>() {
+
+			@Override
+			public int compare(int [] o1, int[] o2) {
+				return o1[1] - o2[1];	// 오름차순 정렬
+			}
+		});
 		
-		heap.add(5);
-		heap.add(4);
-		heap.add(3);
-		heap.add(2);
-		heap.add(1);
+		heap.add(new int[] {100,5});
+		heap.add(new int[] {99,4});
+		heap.add(new int[] {98,3});
+		heap.add(new int[] {97,2});
+		heap.add(new int[] {96,1});
 		
-		System.out.println("heap.poll()="+heap.poll());
+		System.out.println("heap.poll()="+heap.poll()[0]);	// 2번째 인자로 비교, 96출력
 	}
 
 }
