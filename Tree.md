@@ -41,6 +41,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
     }
 </code>
 </pre>
+출처 [click](https://hoho325.tistory.com/105)
 
 ### 문제풀이
 [백준 10815](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon10815/Main.java)
