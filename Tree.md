@@ -30,7 +30,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
             }
         }
 
-
+        // 둘의 부모값이 같아질 때까지 위로 올린다
         while(a != b){
             a = parent[a];
             b = parent[b];
