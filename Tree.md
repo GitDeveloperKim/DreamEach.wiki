@@ -11,7 +11,7 @@
 * ArrayList<Integer> : 입력값 정점들의 정보 
 * parent[] : 나의 부모 정점 
 * depth[] : 나의 깊이 
-* 루트노드가 정해지면 각 노드의 Depth 를 기록할 수 있다 -> DFS 이용
+* 루트노드(1)가 정해지면 각 노드의 Depth 를 기록할 수 있다 -> DFS 이용
 * [백준 3584](https://www.acmicpc.net/problem/3584)
 
 <pre>
