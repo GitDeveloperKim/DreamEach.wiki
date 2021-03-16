@@ -7,6 +7,19 @@ import java.io.InputStreamReader;
 import java.io.OutputStreamWriter;
 </code></pre>
 
+* throws 추가 
+<pre><code>
+import java.io.IOException; 
+public static void main(String[] args) throws IOException {}
+
+// try with resources
+try (작성중) {
+
+} catch (IOException e) {
+
+}
+</code></pre>
+
 * BufferedReader 사용법 
 <pre><code>
 BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); //선언
