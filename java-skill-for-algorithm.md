@@ -1,5 +1,42 @@
+## 자바 입출력 
+* import 추가
+<pre><code>
+import java.io.BufferedReader;
+import java.io.BufferedWriter;
+import java.io.InputStreamReader;
+import java.io.OutputStreamWriter;
+</code></pre>
+
+*BufferedReader 사용법 
+<pre><code>
+BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); //선언
+String s = br.readLine(); //String
+int i = Integer.parseInt(br.readLine()); //Int
+</code></pre>
+
+* StringTokenizer 사용법 
+- StringTokenizer는 line단위로 갱신해줘야함
+<pre><code>
+StringTokenizer st = new StringTokenizer(br.readLine()); //StringTokenizer인자값에 입력 문자열 넣음
+int a = Integer.parseInt(st.nextToken()); //첫번째 호출
+int b = Integer.parseInt(st.nextToken()); //두번째 호출
+String array[] = s.split(" "); //공백마다 데이터 끊어서 배열에 넣음
+</code></pre>
+
+*BufferedWriter 사용법
+- BufferedWriter의 경우 버퍼를 잡아놓았기 때문에 반드시 flush() / close () 를 반드시 호출해 주어 뒤처리를 해주어야 한다. 
+- 자동 개행 기능이 없기 떄문에 개행을 해주어야 할 경우에는 \n를 통해 따로 처리해 주어야 한다.
+<pre><code>
+BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));   //할당된 버퍼에 값 넣어주기
+String s = "abcdefg";   //출력할 문자열
+bw.write(s+"\n");   //버퍼에 있는 값 전부 출력
+bw.flush();   //남아있는 데이터를 모두 출력시킴
+bw.close();   //스트림을 닫음
+</code></pre>
+- 출처 [click](https://blog.naver.com/ka28/221850826909)
+
 ## 람다, sorting
-<pre><code 
+<pre><code>
 Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);
 </code></pre>
 
