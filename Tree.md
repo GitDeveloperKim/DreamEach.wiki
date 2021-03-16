@@ -139,5 +139,13 @@ static void update (int node, int start, int end, int index, long diff) {
 </code>
 </pre>
 
+### 세그먼트 트리 with lazy propagation 
+
+### 세그먼트 트리 with dynamic 
+
+### 세그먼트 트리 with Persistent segment tree
+
+
 ### Fenwick Tree
 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/21)
+
