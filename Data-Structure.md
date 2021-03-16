@@ -1,7 +1,13 @@
 ### 스택 (Stack) 
 
 ### 큐 (Queue)
-
+<pre><code>
+Queue<Integer> q = new LinkedList<Integer>();
+q.add(1);
+while(!q.isEmpty) {
+    int temp = q.poll();
+}
+</code></pre>
 ### 연결 리스트 (Linked list)
 
 ### 이중연결 리스트 (Doubly Linked List)
