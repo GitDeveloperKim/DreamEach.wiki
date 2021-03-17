@@ -97,7 +97,11 @@ int find_lca(int a, int b) {
 출처 [click](https://blog.naver.com/mym0404/222237545153)
 
 ## 세그먼트 트리 (Segment Tree)
-백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
+* 다차원 세그먼트 트리 
+* 세그먼트 트리 with lazy propagation 
+* 세그먼트 트리 with dynamic 
+* 세그먼트 트리 with Persistent segment tree
+* 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
 ___
 문제풀이 [백준2042](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/baekjoon2042/Main.java)
 
@@ -144,6 +148,8 @@ static void update (int node, int start, int end, int index, long diff) {
 }
 </code>
 </pre>
+
+#### 다차원 세그먼트 트리 (multidimensional segment tree)
 
 ### 세그먼트 트리 with lazy propagation 
 
