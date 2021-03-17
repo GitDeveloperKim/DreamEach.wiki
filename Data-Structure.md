@@ -35,7 +35,7 @@ public class Test {
     }
 }
 </pre></code>
-참고 [click](https://eskeptor.tistory.com/98)
+* 참고 [click](https://eskeptor.tistory.com/98)
 
 ### 힙 (Heap) + 우선순위 큐(Priority Queue)
 
