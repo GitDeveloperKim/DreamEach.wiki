@@ -101,6 +101,8 @@ int find_lca(int a, int b) {
 * 세그먼트 트리 with lazy propagation 
 * 세그먼트 트리 with dynamic 
 * 세그먼트 트리 with Persistent segment tree
+* bottom up 구현 
+* top down 구현 
 * 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/9)
 ___
 문제풀이 [백준2042](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/baekjoon2042/Main.java)
