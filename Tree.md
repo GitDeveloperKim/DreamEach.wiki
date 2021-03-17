@@ -151,14 +151,17 @@ static void update (int node, int start, int end, int index, long diff) {
 </code>
 </pre>
 
-#### 다차원 세그먼트 트리 (multidimensional segment tree)
+### 세그먼트 트리 (Bottom up 방식)
+[click](http://arkainoh.blogspot.com/2018/06/segment.tree.html)
 
+#### 다차원 세그먼트 트리 (multidimensional segment tree)
+[click](http://www.secmem.org/blog/2019/11/15/2D-segment-tree/)
 ### 세그먼트 트리 with lazy propagation 
 
 ### 세그먼트 트리 with dynamic 
 
 ### 세그먼트 트리 with Persistent segment tree
-
+[click](http://www.secmem.org/blog/2019/09/18/persistent-segment-tree/)
 
 ### Fenwick Tree
 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/21)
