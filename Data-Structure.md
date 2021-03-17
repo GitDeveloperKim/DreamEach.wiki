@@ -11,6 +11,18 @@ while(!q.isEmpty) {
 ### 연결 리스트 (Linked list)
 
 ### 이중연결 리스트 (Doubly Linked List)
+* add (E e)
+* addFirst(E e)
+* addLast (E e)
+* poll() : 제일 앞의 요소를 반환 받고, 요소 제거
+* pollFirst() 
+* pollLast()
+* peek() : 제일 앞 요소를 반환 받고 요소를 제거하지 않는다
+* peekFirst()
+* peekLast() 
+* get : First, Last에 있는 요소를 반환 받고 요소를 제거하지 않는다
+* getFirst()
+* getLast()
 <pre><code>
 import java.util.ArrayDeque;
 import java.util.Deque;
