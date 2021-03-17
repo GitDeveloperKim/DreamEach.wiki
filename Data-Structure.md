@@ -11,7 +11,7 @@ while(!q.isEmpty) {
 ### 연결 리스트 (Linked list)
 
 ### 이중연결 리스트 (Doubly Linked List)
-* add (E e)
+* add (E e) : deque의 first, last 요소 삽입
 * addFirst(E e)
 * addLast (E e)
 * poll() : 제일 앞의 요소를 반환 받고, 요소 제거
