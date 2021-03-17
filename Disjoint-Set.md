@@ -1,1 +1,6 @@
-ok
+### disjoint set 
+[click](https://gmlwjd9405.github.io/2018/08/31/algorithm-union-find.html)
+
+### union
+
+### find
