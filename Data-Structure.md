@@ -11,6 +11,19 @@ while(!q.isEmpty) {
 ### 연결 리스트 (Linked list)
 
 ### 이중연결 리스트 (Doubly Linked List)
+<pre><code>
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.LinkedList;
+
+public class Test {
+    public static void main(String[] args) {
+        Deque<Integer> deque1 = new ArrayDeque<>();
+        Deque<Double> deque2 = new LinkedList<>();
+    }
+}
+</pre></code>
+참고 [click](https://eskeptor.tistory.com/98)
 
 ### 힙 (Heap) + 우선순위 큐(Priority Queue)
 
