@@ -151,7 +151,7 @@ static void update (int node, int start, int end, int index, long diff) {
 </code>
 </pre>
 
-### 세그먼트 트리 (Bottom up 방식)
+### 세그먼트 트리 (Bottom up 방식 + lazy propagation)
 [click](http://arkainoh.blogspot.com/2018/06/segment.tree.html)
 
 #### 다차원 세그먼트 트리 (multidimensional segment tree)
