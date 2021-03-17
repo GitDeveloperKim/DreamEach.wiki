@@ -153,13 +153,12 @@ static void update (int node, int start, int end, int index, long diff) {
 
 ### 세그먼트 트리 (Bottom up 방식 + lazy propagation)
 [click](http://arkainoh.blogspot.com/2018/06/segment.tree.html)
-
 #### 다차원 세그먼트 트리 (multidimensional segment tree)
 [click](http://www.secmem.org/blog/2019/11/15/2D-segment-tree/)
 ### 세그먼트 트리 with lazy propagation 
-
+[click](https://baeharam.github.io/posts/algorithm/lazy-propagation/)
 ### 세그먼트 트리 with dynamic 
-
+[click](http://www.secmem.org/blog/2019/09/18/persistent-segment-tree/)
 ### 세그먼트 트리 with Persistent segment tree
 [click](http://www.secmem.org/blog/2019/09/18/persistent-segment-tree/)
 
