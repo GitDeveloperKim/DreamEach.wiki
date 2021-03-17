@@ -152,8 +152,8 @@ static void update (int node, int start, int end, int index, long diff) {
 </pre>
 
 ### 세그먼트 트리 (Bottom up 방식 + lazy propagation)
-[click](http://arkainoh.blogspot.com/2018/06/segment.tree.html)
-[my source](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/segmenttree/baekjoon10999/Main.java)
+* [click](http://arkainoh.blogspot.com/2018/06/segment.tree.html)
+* [my source](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/segmenttree/baekjoon10999/Main.java)
 #### 다차원 세그먼트 트리 (multidimensional segment tree)
 [click](http://www.secmem.org/blog/2019/11/15/2D-segment-tree/)
 ### 세그먼트 트리 with lazy propagation 
