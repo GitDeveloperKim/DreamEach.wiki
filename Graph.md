@@ -7,7 +7,7 @@
 * 간선의 배열 
 <pre><code>
 // declare
-public static ArrayList <ArrayList<Integer>> graph;
+public static ArrayList < ArrayList < Integer > > graph;
 
 // init
 graph = new ArrayList<ArrayList<Integer>>();
