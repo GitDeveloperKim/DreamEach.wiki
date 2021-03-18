@@ -127,5 +127,40 @@ public static void dijkstra (int src) {
 }
 </code></pre>
 [백준 1719](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/dijkstra/baekjoon1719/Main.java)
+
+* 크루스컬 (Kruskal)
+<pre><code>
+class Node implements Comparable<Node>{
+	int src;
+	int dst; 
+	int weight;
+	
+	Node (int s, int d, int w) {
+		src = s;
+		dst = d;
+		weight = w;
+	}
+
+	@Override
+	public int compareTo(Node o) {		
+		return this.weight - o.weight;// 가중치로 오름차순 정렬
+	}
+}
+</code></pre>
+<pre><code>
+Collections.sort(arr); // 가중치로 오름차순 정렬
+		
+answer = 0;
+for (Node node : arr) {
+        // 부모노드가 같은지 보고 
+	if (find(node.src) != find(node.dst)) {
+		answer += node.weight;
+                // 같지않으면 합쳐준다
+		union(node.src, node.dst);
+	}
+}
+System.out.println(answer);
+</code></pre>
+
 - 벨만-포드 (Bellman-Ford)
 ### 플로이드-워셜 (Floyd-Warshall)
