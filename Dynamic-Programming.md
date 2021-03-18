@@ -8,6 +8,7 @@
 ## LIS (long increasing subsequence)
 * [lis의 길이를 구하는 3가지 방법](https://shoark7.github.io/programming/algorithm/3-LIS-algorithms)
 * [lis의 길이 구하기 최적화](https://jason9319.tistory.com/113)
+* [백준 2352 문제](https://www.acmicpc.net/problem/2352)
 * [백준 2352 풀이](https://yolo2429.tistory.com/290)
 
 <pre><code>
@@ -55,7 +56,7 @@ private static int lower_bound (int s, int e, int v) {
 }
 </code></pre>
 
-*upper bound
+* upper bound
 <pre><code>
 private static int upperBound(List<Integer> data, int target) {
     int begin = 0;
@@ -75,4 +76,4 @@ private static int upperBound(List<Integer> data, int target) {
 }
 </code></pre>
 
-[출처](https://velog.io/@junhok82/lowerbound-upperbound)
+* [출처](https://velog.io/@junhok82/lowerbound-upperbound)
