@@ -10,7 +10,7 @@
 public static ArrayList < ArrayList < Integer > > graph;
 
 // init
-graph = new ArrayList<ArrayList<Integer>>();
+graph = new ArrayList< ArrayList < Integer > >();
 
 // input 		
 for (int i = 0; i < N+1; i++) {
