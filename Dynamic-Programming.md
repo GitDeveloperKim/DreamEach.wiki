@@ -9,3 +9,70 @@
 * [lis의 길이를 구하는 3가지 방법](https://shoark7.github.io/programming/algorithm/3-LIS-algorithms)
 * [lis의 길이 구하기 최적화](https://jason9319.tistory.com/113)
 * [백준 2352 풀이](https://yolo2429.tistory.com/290)
+
+<pre><code>
+n = Integer.parseInt(br.readLine());
+		
+input = new int[n+1];
+dp = new int [n+1];
+
+st = new StringTokenizer(br.readLine(), " ");
+for (int i = 1; i <= n; i++) {
+	input[i] = Integer.parseInt(st.nextToken());
+}
+		
+dp[1] = input[1];
+int index = 1;
+
+for (int i = 2; i <= n; i++) {
+	if (dp[index] < input[i]) { 
+		dp[++index] = input[i]; 
+	} else {
+		/*
+		int j = 1;
+		for (j = 1; j <= index;j++) {
+			if (dp[j] >= input[i])
+				break;
+		}*/
+		dp[lower_bound(1,index,input[i])] = input[i];
+	}
+}
+		
+sb.append(index+"\n");
+</code></pre>
+* lower bound
+<pre><code>
+private static int lower_bound (int s, int e, int v) {
+	while (s < e) {
+		int mid = (s+e)/2;
+		if (dp[mid] >= v) {
+			e = mid;
+		} else {
+			s = mid+1;
+		}
+	}
+	return e;
+}
+</code></pre>
+
+*upper bound
+<pre><code>
+private static int upperBound(List<Integer> data, int target) {
+    int begin = 0;
+    int end = data.size();
+    
+    while(begin < end) {
+    	int mid = (begin + end) / 2;
+        
+        if(data.get(mid) <= target) {
+        	begin = mid + 1;
+        }
+        else {
+        	end = mid;
+        }
+    }
+    return end;
+}
+</code></pre>
+
+[출처](https://velog.io/@junhok82/lowerbound-upperbound)
