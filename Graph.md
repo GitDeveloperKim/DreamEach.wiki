@@ -167,33 +167,34 @@ System.out.println(answer);
 ### 플로이드-워셜 (Floyd-Warshall)
 <pre>
 <code>
-	V = in.nextInt(); E = in.nextInt();
-	g = new int[V+1][V+1];
+V = in.nextInt();      // 정점
+E = in.nextInt();      // 간선
+g = new int[V+1][V+1]; // 경로
 	
-	for (int i = 0; i <= V; i++) {
-		for (int j = 0; j <=V; j++) {
-			g[i][j] = INF;
-		}
+for (int i = 0; i <= V; i++) {
+	for (int j = 0; j <=V; j++) {
+		g[i][j] = INF; // 최대값으로 세팅 
 	}
+}
 	
-	for (int i = 0; i < E; i++) {
-		int from = in.nextInt();
-		int to = in.nextInt();
-		int value = in.nextInt();
-		
-		g[from][to] = value;
-	}
+for (int i = 0; i < E; i++) {
+	int from = in.nextInt();
+	int to = in.nextInt();
+	int value = in.nextInt();
+	// 경로 채우기 
+	g[from][to] = value;
+}
 	
-	for (int k = 1; k <= V; k++) {
-		for (int i = 1; i <= V; i++) {
-			for (int j = 1; j <= V; j++) {
-				g[i][j] = Math.min(g[i][j], g[i][k]+g[k][j]);
-			}
-		}
-	}
-	
+for (int k = 1; k <= V; k++) {
 	for (int i = 1; i <= V; i++) {
-		answer = Math.min(g[i][i], answer);
+		for (int j = 1; j <= V; j++) {
+			g[i][j] = Math.min(g[i][j], g[i][k]+g[k][j]); // 기존 값과 k를 거쳐서 온 값 비교해 최소값 입력, 점화식 암기!!
+		}
 	}
+}
+	
+for (int i = 1; i <= V; i++) {
+	answer = Math.min(g[i][i], answer);  // 출력 
+}
 </code>
 </pre>
