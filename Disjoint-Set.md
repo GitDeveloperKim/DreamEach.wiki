@@ -1,6 +1,14 @@
 ### disjoint set 
 [click](https://gmlwjd9405.github.io/2018/08/31/algorithm-union-find.html)
 
+### make parent 
+<pre><code>
+parent = new int[V+1];
+for (int i = 1; i <= V; i++) {
+	parent[i] = i;	// 자기자신 가리키기 
+}
+</pre></code>
+
 ### union
 <pre><code>
 public static int find (int x) {
