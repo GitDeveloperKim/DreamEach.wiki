@@ -161,6 +161,7 @@ for (Node node : arr) {
 }
 System.out.println(answer);
 </code></pre>
+* [union-find](https://github.com/GitDeveloperKim/DreamEach/wiki/Disjoint-Set)
 
 - 벨만-포드 (Bellman-Ford)
 ### 플로이드-워셜 (Floyd-Warshall)
