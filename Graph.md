@@ -64,6 +64,7 @@ while (!q.empty()) {
 ## 탐색
 * 깊이 우선탐색 (DFS) 
 * 너비 우선탐색 (BFS) 
+* 0-1 BFS [dfs vs 01bfs vs 다익스트라](https://developingbear.tistory.com/141)
 
 ## 최소비용신장트리 (MST: Minimum Spanning Tree)
 * Prime
