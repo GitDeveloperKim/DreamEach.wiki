@@ -48,6 +48,19 @@ bw.close();   //스트림을 닫음
 </code></pre>
 - 출처 [click](https://blog.naver.com/ka28/221850826909)
 
+## 입력이 붙어있는 문자열로 주어졌을 때 
+011
+111
+110
+<pre><code>
+for (int i = 1; i <= N; i++) {
+	String temp = br.readLine();
+	for (int j = 1; j <= M; j++) {
+		input[i][j] = temp.charAt(j-1)-'0';
+	}
+}
+</code></pre>
+
 ## 람다, sorting
 <pre><code>
 Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
