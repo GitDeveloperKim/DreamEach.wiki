@@ -1,4 +1,26 @@
 ## Convex Hull
+* CCW (Counter Clockwise) 
+* 세점 p1(x1,y1), p2(x2,y2), p3(x3,y3) 이 있을 때 가능한 경우의 수 3가지 
+* 시계 방향 1, 일직선 0, 반시계 방향 1 
+* 공식 : 2S = (x2-x1)(y3-y1) - (y2-y1)(x3-x1)
+* s > 0 : 반시계 방향
+* s = 0 : 일직선
+* s < 0 : 시계 방향
+<pre><code>
+int ccw(int x1, int y1, int x2, int y2, int x3, int y3) {
+    int temp = x1*y2+x2*y3+x3*y1;
+    temp = temp - y1*x2-y2*x3-y3*x1;
+    if (temp > 0) {
+        return 1;
+    } else if (temp < 0) {
+        return -1;
+    } else {
+        return 0;
+    }
+}
+</code></pre>
+[출처](https://www.acmicpc.net/blog/view/27)
+
 * 컨백스 헐이란?
 * [reference](https://beenlife.tistory.com/57)
 1. list[] 에 있는 점들 중 가장 작은 것을 찾아서 기준점으로 선정한다.
