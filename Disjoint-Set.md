@@ -35,9 +35,18 @@ public static int find (int x) {
 public static void union (int x, int y) {
 	x = find(x);
 	y = find(y);
-	
+
+        // 더 큰 노드가 작은 노드를 가리키는 것이 관행
+        if (x < y) {
+            parent[y] = x;
+        } else {
+            parent[x] = y;
+        }	
+/*
+        // 간단히 표현
 	if (x != y) {
 		parent[y] = x;
 	}
+*/
 }
 </pre></code>
