@@ -19,6 +19,7 @@ for (int i = 1; i <= V; i++) {
 </pre></code>
 
 ### find
+* parent[x] = y; // x번 노드의 부모는 y노드 라는 의미
 <pre><code>
 public static int find (int x) {
 	if (x == parent[x]) {
