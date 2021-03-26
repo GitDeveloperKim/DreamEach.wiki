@@ -178,6 +178,12 @@ System.out.println(answer);
 * [union-find](https://github.com/GitDeveloperKim/DreamEach/wiki/Disjoint-Set)
 
 ### 벨만-포드 (Bellman-Ford)
+1) 모든 간선이 양수인 경우
+2) 음수 간선이 있는 경우
+    1. 음수 간선 순환은 없는 경우
+    2. 음수 간선 순환이 있는 경우
+* 음수 간선의 순환을 감지할 수 있다
+* 벨만 포드의 기본 시간 복잡도는 O(VE)로 다익스트라 알고리즘에 비해 느립니다.
 
 ### 플로이드-워셜 (Floyd-Warshall)
 * 모든 노드에서 다른 모든 노드까지의 최단경로를 모두 계산 
