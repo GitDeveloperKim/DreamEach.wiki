@@ -20,7 +20,7 @@ for (int i = 1; i <= V; i++) {
 
 ### find
 * parent[x] = y; // x번 노드의 부모는 y노드 라는 의미
-* 합집합 연산이 편향되게 이루어지는 경우 찾기 함수가 비효율적으로 동작 
+* 합집합 연산이 편향되게 이루어지는 경우 찾기 함수가 비효율적으로 동작 (최악 O(V))
 * 경로 압축(Path Compression) 을 이용, 부모 테이블 값을 바로 갱신 
 <pre><code>
 public static int find (int x) {
