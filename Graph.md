@@ -82,6 +82,7 @@ while (!q.empty()) {
 - 다익스트라 (Dijkstra)
 [나무위키 다익스트라 알고리즘](https://namu.wiki/w/%EB%8B%A4%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 - [다익스트라 최적화](https://justicehui.github.io/2018/08/30/DijkstraOpt/)
+- O(ElogV)
 1. 출발 노드 설정 
 2. 최단 거리 테이블 초기화(무한대)
 3. 방문하지 않은 노드 중에서 최단거리가 가장 짧은 노드 선택
