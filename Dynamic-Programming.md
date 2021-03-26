@@ -4,6 +4,7 @@
 ## 메모이제이션 
 
 ## 냅색 문제 
+* 최적의 원리(Principle of Optimality) : 어떤 문제의 입력 사례의 최적해가 그 입력 사례를 분할한 부분 사례에 대한 최적해를 포함하고 있으면, 그 문제에 대하여 최적의 원리가 성립한다.
 [click](https://gsmesie692.tistory.com/113)
 
 ## LIS (long increasing subsequence)
