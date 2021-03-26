@@ -98,7 +98,7 @@ for (int i = 1 ; i <= n+1; i++) {
 // 선언부
 d = new int [n+1];      // 각 노드에서 최단거리 가중치 저장 
 path = new int [300];	// 잡하장 개수 <= 200
-pq = new PriorityQueue<>((int [] a, int [] b)-> (a[1] > b[1])? 1: -1);	// 우선순위 큐 순서 교정 
+pq = new PriorityQueue<>((int [] a, int [] b)-> (a[1] > b[1])? 1: -1);	// 거리가 짧은 순 오름차순 
 for (int i = 0; i < m; i++) {
 	int src = in.nextInt();
 	int dst = in.nextInt();
