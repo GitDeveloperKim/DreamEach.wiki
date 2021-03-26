@@ -148,6 +148,7 @@ public static void dijkstra (int src) {
    1) 루트 노드가 서로 다르다면 두 노드에 대하여 합집합(Union) 연산을 수행
    2) 루트 노드가 서로 같다면 사이클이 발생
 2. 그래프에 포함되어 있는 모든 간선에 대하여 1번 과정 반복
+* 참고로 방향 그래프에서의 사이클 여부는 DFS를 이용하여 판별
 * [union-find](https://github.com/GitDeveloperKim/DreamEach/wiki/Disjoint-Set)
 <pre><code>
 class Node implements Comparable<Node>{
