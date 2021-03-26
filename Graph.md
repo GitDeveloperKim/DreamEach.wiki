@@ -177,12 +177,16 @@ System.out.println(answer);
 </code></pre>
 * [union-find](https://github.com/GitDeveloperKim/DreamEach/wiki/Disjoint-Set)
 
-- 벨만-포드 (Bellman-Ford)
+### 벨만-포드 (Bellman-Ford)
+
 ### 플로이드-워셜 (Floyd-Warshall)
 * 모든 노드에서 다른 모든 노드까지의 최단경로를 모두 계산 
 * 단계별로 거쳐가는 노드를 기준으로 알고리즘을 수행
 * 매 단계마다 방문하지 않은 노드 중에 최단 거리를 갖는 노드를 찾는 과정이 필요없다
 * 플로이드 워셜은 2차원 테이블에 최단거리 정보를 저장 (dp)
+1. 각 단계마다 특정한 노드 K를 거쳐 가는 경우를 확인 
+2. a에서 b로 가는 최단 거리보다 a에서 k를 거쳐 b로 가는 거리가 더 짧은지 검사
+3. 점화식 : Dab = min(Dab, Dak+Dkb)
 <pre>
 <code>
 V = in.nextInt();      // 정점
