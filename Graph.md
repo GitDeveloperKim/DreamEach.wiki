@@ -143,6 +143,12 @@ public static void dijkstra (int src) {
 [백준 1719](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/dijkstra/baekjoon1719/Main.java)
 
 * 크루스컬 (Kruskal)
+* 사이클 판별 알고리즘 
+1. 각 간선을 하나씩 확인함 두 노드의 루트 노드를 확인
+   1) 루트 노드가 서로 다르다면 두 노드에 대하여 합집합(Union) 연산을 수행
+   2) 루트 노드가 서로 같다면 사이클이 발생
+2. 그래프에 포함되어 있는 모든 간선에 대하여 1번 과정 반복
+* [union-find](https://github.com/GitDeveloperKim/DreamEach/wiki/Disjoint-Set)
 <pre><code>
 class Node implements Comparable<Node>{
 	int src;
@@ -175,7 +181,6 @@ for (Node node : arr) {
 }
 System.out.println(answer);
 </code></pre>
-* [union-find](https://github.com/GitDeveloperKim/DreamEach/wiki/Disjoint-Set)
 
 ### 벨만-포드 (Bellman-Ford)
 1) 모든 간선이 양수인 경우
