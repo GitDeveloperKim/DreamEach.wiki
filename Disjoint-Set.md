@@ -18,8 +18,7 @@ for (int i = 1; i <= V; i++) {
 }
 </pre></code>
 
-### union
-* 더 큰 노드가 작은 노드를 가리키는 것이 관행 (1)<-(4)
+### find
 <pre><code>
 public static int find (int x) {
 	if (x == parent[x]) {
@@ -29,7 +28,8 @@ public static int find (int x) {
 	}		
 }
 </pre></code>
-### find
+### union
+* 더 큰 노드가 작은 노드를 가리키는 것이 관행 (1)<-(4)
 <pre><code>
 public static void union (int x, int y) {
 	x = find(x);
