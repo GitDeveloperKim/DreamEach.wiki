@@ -122,6 +122,10 @@ public static void dijkstra (int src) {
 	    int [] node = pq.poll();	// 현재 시작점 
 	    int cur_node = node[0];
 	    int cur_dist = node[1];
+
+            // 최적화 2021-03-26 추가 (나동빈님 다익스트라 강의 참조) 
+            if (cur_dist > d[cur_node]) // 이미 방문이 끝난 것으로 간주
+                continue;
 			
 	    for (int i = 0; i < mat.get(cur_node).size(); i++) {
 	    	    int next_node = mat.get(cur_node).get(i)[0];	//현재노드에서 다음 노드로 이동할때 cost
