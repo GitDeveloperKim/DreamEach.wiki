@@ -4,6 +4,5 @@ Welcome to the DreamEach wiki!
 [google code style](https://code.google.com/p/google-styleguide/)
 
 ## 빅오 표기법 
-
-## 일반적으로 1억번 이상 연산을 수행하면 죽음
+* 일반적으로 1억번 이상 연산을 수행하면 죽음
  
