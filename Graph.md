@@ -207,9 +207,11 @@ for (int i = 0; i < E; i++) {
 	// 경로 채우기 
 	g[from][to] = value;
 }
-	
+// 거쳐 가는 노드	
 for (int k = 1; k <= V; k++) {
+        // 출발 노드
 	for (int i = 1; i <= V; i++) {
+                // 도착 노드
 		for (int j = 1; j <= V; j++) {
 			g[i][j] = Math.min(g[i][j], g[i][k]+g[k][j]); // 기존 값과 k를 거쳐서 온 값 비교해 최소값 입력, 점화식 암기!!
 		}
