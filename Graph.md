@@ -31,7 +31,7 @@ for (int i = 0; i < M; i++) {
 * 여러가지 답이 존재 
 * 모든 원소를 방문하기 전에 큐가 빈다면 사이클이 존재한다고 판단 
 * DFS 로도 구현 가능 
-위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
+* 위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
 * 진입 차수 (indegree) : 특정한 노드로 들어오는 간선의 개수
 * 진출차수 (outdegree) : 특정한 노드에서 나가는 간선의 개수
 1. 진입차수가 0인 모든 노드를 큐에 넣는다
