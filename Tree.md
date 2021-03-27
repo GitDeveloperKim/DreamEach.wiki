@@ -76,7 +76,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
 	}
 </code></pre>
 
-<code><pre>
+<pre><code>
 	public static void make_parent ( ) {
 		for (int j = 1 ; j < k; j++) {
 			for (int i = 1; i<= N; i++) {
