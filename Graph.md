@@ -27,6 +27,10 @@ for (int i = 0; i < M; i++) {
 </code></pre>
 
 ## 위상정렬 (Topological Sort)
+* 순환하지 않는 방향그래프에서 사용 (DAG: Direct Acyclic Graph)
+* 여러가지 답이 존재 
+* 모든 원소를 방문하기 전에 큐가 빈다면 사이클이 존재한다고 판단 
+* DFS 로도 구현 가능 
 위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
 * 진입 차수 (indegree) : 특정한 노드로 들어오는 간선의 개수
 * 진출차수 (outdegree) : 특정한 노드에서 나가는 간선의 개수
@@ -35,10 +39,7 @@ for (int i = 0; i < M; i++) {
    1) 큐에서 원소를 꺼내 해당 노드에서 나가는 선을 그래프에서 제거한다
    2) 새롭게 진입차수가 0이된 노드를 큐에 넣는다.
 * 결과적으로 각 노드가 큐에 들어온 순서가 위상 정렬을 수행한 결과와 같다
-* 순환하지 않는 방향그래프에서 사용 (DAG: Direct Acyclic Graph)
-* 여러가지 답이 존재 
-* 모든 원소를 방문하기 전에 큐가 빈다면 사이클이 존재한다고 판단 
-* DFS 로도 구현 가능 
+
 <pre><code> 
 // input 
 for (int i = 0; i < M; i++) {
