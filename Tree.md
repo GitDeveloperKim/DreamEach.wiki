@@ -58,6 +58,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
 * sparse table 확인 필요 [click](https://onedaycoding.tistory.com/132)
 * Sparse Table 에서 arr[i][j] = arr[ arr[i][j-1] ][j-1]
 * j 값은 총 log2(노드 수) 로 계산 
+* [백준 11438 lca2](https://www.acmicpc.net/problem/11438)
 <pre><code>
 int find_lca(int a, int b) {
     if (depth[a] < depth[b]) { // a가 더 깊은 노드가 되게
