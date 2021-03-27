@@ -61,6 +61,30 @@ static int solve(int a, int a_depth, int b, int b_depth){
 * 총 15칸 올라가야 한다면 (8칸 -> 4칸 -> 2칸 -> 1칸)
 * 메모리를 조금 더 사용하여 각 노드에 대하여 2^i 번 부모에 대한 정보를 기록 / 시간복잡도 O(NlogN)
 * [백준 11438 lca2](https://www.acmicpc.net/problem/11438)
+
+<pre><code>
+	public static void find_depth (int from, int depth) {
+		d[from] = depth;
+		
+		for (int i = 0; i < mat[from].size(); i++) {
+			int to = mat[from].get(i);
+			if (d[to] == 0) {
+				parent[to][0] = from; // 기저 배열 생성
+				find_depth(mat[from].get(i), depth+1);
+			}
+		}
+	}
+</code></pre>
+<code><pre>
+	
+	public static void make_parent ( ) {
+		for (int j = 1 ; j < k; j++) {
+			for (int i = 1; i<= N; i++) {
+				parent[i][j] = parent[ parent[i][j-1] ] [j-1];
+			}
+		}
+	}
+</code></pre>
 <pre><code>
 int find_lca(int a, int b) {
     if (depth[a] < depth[b]) { // a가 더 깊은 노드가 되게
