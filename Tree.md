@@ -59,7 +59,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
 * Sparse Table 에서 arr[i][j] = arr[ arr[i][j-1] ][j-1]
 * j 값은 총 log2(노드 수) 로 계산 
 * 총 15칸 올라가야 한다면 (8칸 -> 4칸 -> 2칸 -> 1칸)
-* 메모리를 조금 더 사용하여 각 노드에 대하여 2^i 번 부모에 대한 정보를 기록 / 시간복잡도 O(NlogN)
+* 메모리를 조금 더 사용하여 각 노드에 대하여 2^i 번 부모에 대한 정보를 기록 / 시간복잡도 O(MlogN)
 * [백준 11438 lca2](https://www.acmicpc.net/problem/11438)
 
 <pre><code>
@@ -75,6 +75,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
 		}
 	}
 </code></pre>
+
 <code><pre>
 	
 	public static void make_parent ( ) {
@@ -85,6 +86,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
 		}
 	}
 </code></pre>
+
 <pre><code>
 int find_lca(int a, int b) {
     if (depth[a] < depth[b]) { // a가 더 깊은 노드가 되게
