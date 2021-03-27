@@ -58,6 +58,8 @@ static int solve(int a, int a_depth, int b, int b_depth){
 * sparse table 확인 필요 [click](https://onedaycoding.tistory.com/132)
 * Sparse Table 에서 arr[i][j] = arr[ arr[i][j-1] ][j-1]
 * j 값은 총 log2(노드 수) 로 계산 
+* 총 15칸 올라가야 한다면 (8칸 -> 4칸 -> 2칸 -> 1칸)
+* 메모리를 조금 더 사용하여 각 노드에 대하여 2^i 번 부모에 대한 정보를 기록 / 시간복잡도 O(NlogN)
 * [백준 11438 lca2](https://www.acmicpc.net/problem/11438)
 <pre><code>
 int find_lca(int a, int b) {
