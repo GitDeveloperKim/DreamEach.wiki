@@ -28,6 +28,8 @@ for (int i = 0; i < M; i++) {
 
 ## 위상정렬 (Topological Sort)
 위상정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=3579618&cid=59086&categoryId=59093)
+* 진입 차수 (indegree) : 특정한 노드로 들어오는 간선의 개수
+* 진출차수 (outdegree) : 특정한 노드에서 나가는 간선의 개수
 <pre><code> 
 // input 
 for (int i = 0; i < M; i++) {
