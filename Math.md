@@ -4,11 +4,12 @@
 * GCD()
 * 수도코드
 <pre><code>
-function gcd (a,b):
-    if a%b == 0
+int gcd (a,b){
+    if (a%b == 0)
         return b
     else 
         return gcd(b, a%b)
+}
 </code></pre>
 
 ## 정수론 
