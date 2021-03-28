@@ -6,6 +6,38 @@
 ## 냅색 문제 
 * 최적의 원리(Principle of Optimality) : 어떤 문제의 입력 사례의 최적해가 그 입력 사례를 분할한 부분 사례에 대한 최적해를 포함하고 있으면, 그 문제에 대하여 최적의 원리가 성립한다.
 [click](https://gsmesie692.tistory.com/113)
+<pre><code>
+import java.util.Scanner;
+
+public class Main {
+	public static int N,K;
+	public static int []w = new int[100000];
+	public static int []v = new int[100000];
+	public static int [][] d = new int [101][100001];
+	
+	public static void main(String[] args) {
+		Scanner in = new Scanner (System.in);
+		N = in.nextInt();
+		K = in.nextInt();
+		
+		for (int i = 1; i <= N; i++) {
+			w[i] = in.nextInt();
+			v[i] = in.nextInt();
+		}
+				
+		for (int i = 1; i <= N; i++) {
+			for (int j = 1; j <= K; j++){
+				if (j-w[i] >= 0) {
+					d[i][j] = Math.max(d[i-1][j],d[i-1][j-w[i]] + v[i]);					
+				} else {
+					d[i][j] = d[i-1][j];
+				}
+			}
+		}
+		System.out.println(d[N][K]);
+	}
+}
+</code></pre>
 
 ## LIS (long increasing subsequence)
 * [lis의 길이를 구하는 3가지 방법](https://shoark7.github.io/programming/algorithm/3-LIS-algorithms)
