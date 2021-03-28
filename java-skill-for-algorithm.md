@@ -25,6 +25,8 @@ try (작성중) {
 BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); //선언
 String s = br.readLine(); //String
 int i = Integer.parseInt(br.readLine()); //Int
+
+String [] str = br.readLine().split(" ");
 </code></pre>
 
 * StringTokenizer 사용법 
