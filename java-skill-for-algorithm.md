@@ -1,4 +1,10 @@
 ## 자바 입출력 
+* 간단한 입출력 
+<pre><code>
+Scanner in = new Scanner(System.in);
+int a = in.nextInt();
+</code></pre>
+
 * import 추가
 <pre><code>
 import java.io.BufferedReader;
@@ -58,7 +64,7 @@ bw.close();   //스트림을 닫음
 for (int i = 1; i <= N; i++) {
 	String temp = br.readLine();
 	for (int j = 1; j <= M; j++) {
-		input[i][j] = temp.charAt(j-1)-'0';
+		input[i][j] = temp.charAt(j-1)-'0'; // 숫자로 변경 코드
 	}
 }
 </code></pre>
@@ -77,7 +83,6 @@ Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
 * [참고](https://www.acmicpc.net/board/view/6682)
 * [백준 5639](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/tree/baekjoon5639/Main.java)
 <pre><code>
-Scanner in = new Scanner (System.in);
 BufferedReader br = new BufferedReader (new InputStreamReader(System.in));
 // String str = null;
 String str = ""; // 초기화 안해주면 백준에서 nullpointer exception 발생 시킴 
