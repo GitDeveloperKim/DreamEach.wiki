@@ -11,16 +11,16 @@
 
 * 점화식이란 인접한 항들 사이의 관계식 
 
-## 메모이제이션 (memoization)
+### 메모이제이션 (memoization)
 * 한번 계산한 결과를 메모리 공간에 메모하는 기법
    - 같은문제를 다시 호출하면 메모했던 결과를 가져옴
    - 값을 기록해 놓는다는 점에서 캐싱(caching)
 
-## 점화식 
+### 점화식 
 
-## 메모이제이션 
+### 메모이제이션 
 
-## 냅색 문제 
+### 냅색 문제 
 * 최적의 원리(Principle of Optimality) : 어떤 문제의 입력 사례의 최적해가 그 입력 사례를 분할한 부분 사례에 대한 최적해를 포함하고 있으면, 그 문제에 대하여 최적의 원리가 성립한다.
 [click](https://gsmesie692.tistory.com/113)
 <pre><code>
@@ -56,7 +56,7 @@ public class Main {
 }
 </code></pre>
 
-## LIS (long increasing subsequence)
+### LIS (long increasing subsequence)
 * [lis의 길이를 구하는 3가지 방법](https://shoark7.github.io/programming/algorithm/3-LIS-algorithms)
 * [lis의 길이 구하기 최적화](https://jason9319.tistory.com/113)
 * [백준 2352 문제](https://www.acmicpc.net/problem/2352)
