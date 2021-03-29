@@ -51,9 +51,9 @@ bw.close();   //스트림을 닫음
 - 출처 [click](https://blog.naver.com/ka28/221850826909)
 
 ## 입력이 붙어있는 문자열로 주어졌을 때 
-011
-111
-110
+011 
+111 
+110 
 <pre><code>
 for (int i = 1; i <= N; i++) {
 	String temp = br.readLine();
@@ -79,9 +79,11 @@ Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
 <pre><code>
 Scanner in = new Scanner (System.in);
 BufferedReader br = new BufferedReader (new InputStreamReader(System.in));
-String str = null;
+// String str = null;
+String str = ""; // 초기화 안해주면 백준에서 nullpointer exception 발생 시킴 
 while ((str=br.readLine()) != null && str.length() != 0) {
-
+    StringTokenizer st = new StringTokenizer (str);
+   ....
 }
 </code></pre>
 
