@@ -197,3 +197,47 @@ static void update (int node, int start, int end, int index, long diff) {
 
 ### 머지 소트 트리 
 [click](https://blog.naver.com/kks227/221400656663)
+[reference](https://yeoulcoding.tistory.com/130)
+
+<pre>
+<code>public ArrayList<Integer>init (int left, int right, int pos) {
+    int (left == right) {
+        tree[pos] = new ArrayList<>();
+        tree[pos].add(arr[left]);
+        return tree[pos];
+    }
+    int mid = (left + right) /2;
+    ArrayList<Integer> leftArr = init(left, mid, pos*2);
+    ArrayList<Integer> rightArr = init(mid+1, right, pos*2+1);
+    return tree[pos] = merge(leftArr, rightArr);
+}
+</code>
+<code>
+public ArrayList<Integer> merge(ArrayList<Integer> leftArr, ArrayList<Integer> rightArr) {
+    ArrayList<Integer> returnArr = new ArrayList<>();
+    int i = 0;
+    int j = 0;
+    leftLen = leftArr.size();
+    riightLen = rightArr.size();
+
+    while(i < leftLen && j < rightLen) {
+        if (leftArr.get(i) <= rightArr.get(i)) {
+            returnArr.add(leftArr.get(i);
+            i++;
+        } else { 
+            returnArr.add(rightArr.get(j);
+            j++;
+        }
+    }
+    while (i < leftLen) {
+        returnArr.add(left.get(i);
+        i++;
+    }
+    while (j < rightLen) {
+        returnArr.add(right.get(j);
+        j++;
+    }
+    return returnArr;
+}
+</code>
+</pre>
