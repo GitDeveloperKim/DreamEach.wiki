@@ -5,6 +5,15 @@ Scanner in = new Scanner(System.in);
 int a = in.nextInt();
 </code></pre>
 
+* 서식문자 출력 [click](https://freedeveloper.tistory.com/263) [ click](https://the-duchi.tistory.com/12)
+<pre><code>
+int a = 100;
+double d = 1.1234567;
+String str = String.format("문자열 서식: %05d", a);
+System.out.printf("%5d \n", a); // 자동 개행 안됨
+System.out.printf("%.3f\n", d); // %.nf 소수점 아래 n번째 자리까지 출력 (반올림)
+</code></pre>
+
 * import 추가
 <pre><code>
 import java.io.BufferedReader;
