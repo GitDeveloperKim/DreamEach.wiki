@@ -1,12 +1,11 @@
 ### 구현 
-dx = {0, -1, 0, 1} \n
-dy = {1, 0, -1, 0} \n
+- dx = {0, -1, 0, 1} 
+- dy = {1, 0, -1, 0} 
 
-// 체스 장기 말
-public static int[] Dx = new int[]{-2, -2, -1, -1, 1, 1, 2, 2}; 
-public static int[] Dy = new int[]{1, -1, 2, -2, 2, -2, 1, -1}; 
+- public static int[] Dx = new int[]{-2, -2, -1, -1, 1, 1, 2, 2}; 
+- public static int[] Dy = new int[]{1, -1, 2, -2, 2, -2, 1, -1}; 
 
-x,y = 2,2 // 현재 위치
+- x,y = 2,2 // 현재 위치
 
 다음위치 
 nx = x + dx[i]
