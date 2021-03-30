@@ -97,7 +97,7 @@ while ((str=br.readLine()) != null && str.length() != 0) {
 BufferedReader br = new BufferedReader (new InputStreamReader(System.in));
 		
 // 정렬하여 배열에 넣는법 Stream
-arr = Arrays.stream(br.readLine().split(" "))
+int [] arr = Arrays.stream(br.readLine().split(" "))
 		.mapToInt(Integer::parseInt)
 		.sorted()
 		.toArray();
