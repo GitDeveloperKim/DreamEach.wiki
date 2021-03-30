@@ -7,10 +7,10 @@
 
 - x,y = 2,2 // 현재 위치
 
-다음위치 
-nx = x + dx[i]
-ny = y + dy[i]
-arr[ny][nx] // 반대로 넣어야 x,y 의미 
+- 다음위치 
+- nx = x + dx[i]
+- ny = y + dy[i]
+- arr[ny][nx] // 반대로 넣어야 x,y 의미 
 
 
 ### 스위핑 
