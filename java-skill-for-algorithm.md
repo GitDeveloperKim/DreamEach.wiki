@@ -113,7 +113,7 @@ int [] arr = Arrays.stream(br.readLine().split(" "))
 Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
 </code></pre>
 
-## 자바 우선순위 큐 (힙) 
+## Comparator, Comparable 사용법 <자바 우선순위 큐 (힙) >
 * 낮은 숫자부터 큰숫자로 오름차순으로 정렬
 * Collections.serverOrder(), Comparable() 를 이용하여 변경 
 * peek() : top이 가리키는 데이터, 우선순위가 가장 높은 데이터 
