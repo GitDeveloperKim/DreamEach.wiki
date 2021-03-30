@@ -24,6 +24,7 @@
 3. 현재 부분합이 M보다 작다면 end를 1 증가 시킨다 
 4. 현재 부분합이 M보다 크거나 같다면, start를 1 증가 시킨다 
 5. 모든 경우를 확인할 때까지 2번부터 4번까지 과정을 반복한다
+* [백준3273](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/twopointer/baekjoon3273/Main.java)
 
 ### 접두사 합
 * 배열의 맨 앞부터 특정 위치까지의 합을 미리 구해놓은것 
