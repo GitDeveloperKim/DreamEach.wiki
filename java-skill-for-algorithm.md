@@ -5,7 +5,7 @@ Scanner in = new Scanner(System.in);
 int a = in.nextInt();
 </code></pre>
 
-* 서식문자 출력 [click](https://freedeveloper.tistory.com/263) [ click](https://the-duchi.tistory.com/12)
+* 서식문자 (소숫점 출력) [click](https://freedeveloper.tistory.com/263) [ click](https://the-duchi.tistory.com/12)
 <pre><code>
 int a = 100;
 double d = 1.1234567;
