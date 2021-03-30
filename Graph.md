@@ -164,6 +164,7 @@ public static void dijkstra (int src) {
 2. 그래프에 포함되어 있는 모든 간선에 대하여 1번 과정 반복
 * 참고로 방향 그래프에서의 사이클 여부는 DFS를 이용하여 판별
 * [union-find](https://github.com/GitDeveloperKim/DreamEach/wiki/Disjoint-Set)
+* [백준1197 최소 스패닝 트리 소스](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/kruskal/baekjoon1197/Main.java)
 <pre><code>
 class Node implements Comparable<Node>{
 	int src;
