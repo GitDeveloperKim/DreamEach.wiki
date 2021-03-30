@@ -127,7 +127,7 @@ class Node implements Comparable<Node> {
 
 	@Override
 	public int compareTo(Node next) {
-		return this.val - next.val;
+		return this.val - next.val;    // 오름차순 정렬
 	}
 }
 </code></pre>
