@@ -1,8 +1,8 @@
 ### 구현 
-- dx = {0, -1, 0, 1} 
+- dx = {0, -1, 0, 1} // 동서남북
 - dy = {1, 0, -1, 0} 
 
-- public static int[] Dx = new int[]{-2, -2, -1, -1, 1, 1, 2, 2}; 
+- public static int[] Dx = new int[]{-2, -2, -1, -1, 1, 1, 2, 2}; // 체스 말
 - public static int[] Dy = new int[]{1, -1, 2, -2, 2, -2, 1, -1}; 
 
 - x,y = 2,2 // 현재 위치
