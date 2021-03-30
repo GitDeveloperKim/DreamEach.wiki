@@ -78,15 +78,6 @@ for (int i = 1; i <= N; i++) {
 }
 </code></pre>
 
-## 람다, sorting
-<pre><code>
-Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
-</code></pre>
-
-## 자주쓰는 변수명, 함수명 
-* from, to
-* src, dst
-
 ## input 
 * 입력 갯수가 주어지지 않았을 때 
 * [참고](https://www.acmicpc.net/board/view/6682)
@@ -99,6 +90,27 @@ while ((str=br.readLine()) != null && str.length() != 0) {
     StringTokenizer st = new StringTokenizer (str);
    ....
 }
+</code></pre>
+
+## 자바 Stream (map, sorted, toArray)
+<pre><code>
+BufferedReader br = new BufferedReader (new InputStreamReader(System.in));
+		
+// 정렬하여 배열에 넣는법 Stream
+arr = Arrays.stream(br.readLine().split(" "))
+		.mapToInt(Integer::parseInt)
+		.sorted()
+		.toArray();
+</code></pre>
+
+
+## 자주쓰는 변수명, 함수명 
+* from, to
+* src, dst
+
+## 람다, sorting
+<pre><code>
+Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
 </code></pre>
 
 ## 자바 우선순위 큐 (힙) 
