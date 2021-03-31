@@ -113,6 +113,11 @@ int [] arr = Arrays.stream(br.readLine().split(" "))
 Arrays.sort(arr, (int []a, int []b)->a[0] - b[0]);    // 오름차순
 </code></pre>
 
+## Comparator 와 Comparable 차이 + 람다
+[reference](https://dublin-java.tistory.com/12)
+* Comparable - 이 인터페이스를 구현한 객체 스스로에게 부여하는 한 가지 기본 정렬 규칙을 설정하는 목적으로 사용 
+* Comparator - 이 인터페이스를 구현한 클래스틑 정렬 규칙 그 자체를 의미하며, 기본 정렬 규칙과 다르게 원하는 대로 정렬 순서를 지정  
+
 ## Comparable <클래스 인터페이스 상속>
 <pre><code>
 class Node implements Comparable<Node> {
