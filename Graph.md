@@ -79,7 +79,43 @@ while (!q.empty()) {
 * 너비 우선탐색 (BFS) 
 * 0-1 BFS [dfs vs 01bfs vs 다익스트라](https://developingbear.tistory.com/141)
 * 0-1 BFS 시간 복잡도 O(E+V) [click](https://codeforces.com/blog/entry/22276)
-
+* 0-1 BFS 코드 
+<pre><code>
+public static int bfs () {
+        int answer = 0;
+	dq = new ArrayDeque<>();
+	dq.add(new Node(1,1,input[1][1]));
+	visited[1][1] = true;
+		
+	while (!dq.isEmpty()) {
+		Node cur= dq.pollFirst();
+		answer = cur.sum;
+		
+		int nx = cur.x;
+		int ny = cur.y;
+		
+		if (nx == M && ny == N) {
+			return answer;
+		}
+		for (int i = 0; i < 4; i++) {
+			nx = cur.x + x[i];
+			ny = cur.y + y[i];
+			
+			if (nx < 1 || nx > M || ny < 1 || ny > N)
+				continue;				
+			if (visited[ny][nx]) 
+				continue;
+			
+			visited[ny][nx] = true;
+			if (input[ny][nx] == 1) {
+				dq.addLast(new Node(nx,ny,answer+input[ny][nx]));
+			} else {
+				dq.addFirst(new Node(nx,ny,answer+input[ny][nx]));
+			}
+		}
+	}
+}
+</code></pre>
 ## 최소비용신장트리 (MST: Minimum Spanning Tree)
 * Prime
 * Kruskal
