@@ -137,6 +137,9 @@ ___
 문제풀이 [백준2042](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/baekjoon2042/Main.java)
 
 세그먼트 트리 생성 수도코드
+<pre><code>
+tree = new int [1 << (my_log(200_0000)+1)]; // 200_0000 리프노드의 최대갯수
+</code></pre>
 <pre>
 <code>
 static long init (int node, int start, int end) {
