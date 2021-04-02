@@ -41,7 +41,7 @@ BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); //선�
 String s = br.readLine(); //String
 int i = Integer.parseInt(br.readLine()); //Int
 
-String [] str = br.readLine().split(" ");
+String [] str = br.readLine().split(" "); // 띄어쓰기로 스트링 저장 
 </code></pre>
 
 * StringTokenizer 사용법 
@@ -60,8 +60,9 @@ String array[] = s.split(" "); //공백마다 데이터 끊어서 배열에 넣�
 - 자동 개행 기능이 없기 떄문에 개행을 해주어야 할 경우에는 \n를 통해 따로 처리해 주어야 한다.
 <pre><code>
 BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));   //할당된 버퍼에 값 넣어주기
-String s = "abcdefg";   //출력할 문자열
-bw.write(s+"\n");   //버퍼에 있는 값 전부 출력
+StringBuilder s = "abcdefg";   // 출력할 문자열
+s.append(answer+"");           // 정답 문자열 추가
+bw.write(s.toString());        // 버퍼에 있는 값 전부 출력
 bw.flush();   //남아있는 데이터를 모두 출력시킴
 bw.close();   //스트림을 닫음
 </code></pre>
