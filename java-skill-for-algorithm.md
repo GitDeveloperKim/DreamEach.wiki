@@ -93,6 +93,8 @@ while ((str=br.readLine()) != null && str.length() != 0) {
 </code></pre>
 
 ## 자바 Stream (map, sorted, toArray)
+* [reference](https://beomseok95.tistory.com/218)
+* [reference](https://coding-factory.tistory.com/574)
 <pre><code>
 BufferedReader br = new BufferedReader (new InputStreamReader(System.in));
 		
