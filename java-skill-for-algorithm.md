@@ -106,10 +106,14 @@ int [] arr = Arrays.stream(br.readLine().split(" "))
 		.sorted()
 		.toArray();
 </code>
-<code> // answer 는 리스트, ArrayList형
+<code> 
+// ....
+// answer 는 리스트, ArrayList형
 answer.stream()
 	.sorted()
 	.forEach(d->System.out.print(d+" "));
+       //.forEach(System.out::println);
+       //.forEach(System.out::print);
 
 </code>
 </pre>
