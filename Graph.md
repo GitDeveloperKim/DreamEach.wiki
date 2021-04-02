@@ -114,6 +114,7 @@ public static int bfs () {
 			}
 		}
 	}
+        return answer;
 }
 </code></pre>
 ## 최소비용신장트리 (MST: Minimum Spanning Tree)
