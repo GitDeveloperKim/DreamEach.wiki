@@ -101,7 +101,14 @@ int [] arr = Arrays.stream(br.readLine().split(" "))
 		.mapToInt(Integer::parseInt)
 		.sorted()
 		.toArray();
-</code></pre>
+</code>
+<code> // answer 는 리스트, ArrayList형
+answer.stream()
+	.sorted()
+	.forEach(d->System.out.print(d+" "));
+
+</code>
+</pre>
 
 
 ## 자주쓰는 변수명, 함수명 
