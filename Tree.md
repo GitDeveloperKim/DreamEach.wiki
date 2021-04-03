@@ -137,6 +137,7 @@ ___
 문제풀이 [백준2042](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/baekjoon2042/Main.java)
 
 세그먼트 트리 생성 수도코드
+* 트리의 크기를 구하는 원리 [click](https://www.crocus.co.kr/648)
 <pre><code>
 tree = new int [1 << (my_log(200_0000)+1)]; // 200_0000 리프노드의 최대갯수
 </code></pre>
