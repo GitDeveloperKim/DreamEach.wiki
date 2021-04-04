@@ -12,6 +12,7 @@
 - ny = y + dy[i]
 - arr[ny][nx] // 반대로 넣어야 x,y 의미 
 
+### 희소테이블 (sparse table)
 
 ### 스위핑 
 
