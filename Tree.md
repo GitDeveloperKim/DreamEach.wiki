@@ -192,7 +192,7 @@ static void update (int node, int start, int end, int index, long diff) {
 <pre><code>
 public static int kth (int node, int start, int end, int k) {
 	if (start == end) {
-		return start;
+		return start; // 인덱스를 리턴
 	} else {
 		int mid = (start+end)/2;
 		// 왼쪽 자식 노드보다 현재값이 크거나 같다면 우측 탐색해야함 
