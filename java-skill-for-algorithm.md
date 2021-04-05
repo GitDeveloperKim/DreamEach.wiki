@@ -151,6 +151,26 @@ class Node implements Comparable<Node> {
 		return this.val - next.val;    // 오름차순 정렬
 	}
 }
+
+class Point implements Comparable<Point> {
+	int node;
+	int value;	
+	Point (int node, int value) {
+		this.node = node;
+		this.value = value;
+	}
+	@Override
+	public int compareTo(Point o) {	
+                // 오름차순
+		if (this.value - o.value > 0) {
+			return 1;
+		} else if (this.value - o.value == 0) {
+			return 0;
+		} else {
+			return -1;
+		}
+	}
+}
 </code></pre>
 
 ## Comparator 사용법 <자바 우선순위 큐 (힙) >
