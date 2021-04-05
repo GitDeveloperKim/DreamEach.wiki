@@ -183,6 +183,27 @@ static void update (int node, int start, int end, int index, long diff) {
 }
 </code>
 </pre>
+* k번째 수 찾기 
+    1) 전체 가질수 있는 수를 0으로 초기화하여 배열로 만듬 
+    2) 세그먼트 트리에 들어온 해당 숫자의 인덱스(리프)를 1 증가 시킴 
+    3) 구해야하는 k번째 수를 구간합을 이용해 구함 
+    4) 비교할때 왼쪽 자식과 비교한다, 왼쪽 자식보다 크면 그 구간을 포함하는 것
+    5) 우리가 구해야 하는것은 1~N 까지의 구간합이 K인데 그 숫자 N을 구하면 된다 
+<pre><code>
+public static int kth (int node, int start, int end, int k) {
+	if (start == end) {
+		return start;
+	} else {
+		int mid = (start+end)/2;
+		// 왼쪽 자식 노드보다 현재값이 크거나 같다면 우측 탐색해야함 
+		if (k > tree[2*node]) 
+			return kth(2*node+1, mid+1, end, k-tree[node*2]);
+		else 
+			return kth(2*node, start, mid, k);
+	}
+}
+</pre></code>
+[백준 12899 데이터구조](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/segmenttree/baekjoon12899/Main.java)
 
 ### 세그먼트 트리 (Bottom up 방식 + lazy propagation)
 * [click](http://arkainoh.blogspot.com/2018/06/segment.tree.html)
