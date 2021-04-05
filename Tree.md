@@ -196,10 +196,14 @@ public static int kth (int node, int start, int end, int k) {
 	} else {
 		int mid = (start+end)/2;
 		// 왼쪽 자식 노드보다 현재값이 크거나 같다면 우측 탐색해야함 
-		if (k > tree[2*node]) 
-			return kth(2*node+1, mid+1, end, k-tree[node*2]); // (k값은 왼쪽 구간합 + 오른쪽 구간합이므로) 왼쪽 구간합을 빼줘야한다
-		else // k<= tree[2*node]
-			return kth(2*node, start, mid, k);
+		if (k > tree[2*node]) {
+                    // (k값은 왼쪽 구간합 + 오른쪽 구간합이므로) 오른쪽 구간을 탐색할때는 왼쪽 구간합을 빼줘야한다
+		    return kth(2*node+1, mid+1, end, k-tree[node*2]); 
+                }
+		else // k<= tree[2*node] 
+		{
+        	     return kth(2*node, start, mid, k);
+                }
 	}
 }
 </pre></code>
