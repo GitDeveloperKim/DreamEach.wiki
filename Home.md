@@ -11,6 +11,10 @@ Welcome to the DreamEach wiki!
 * boolean 값은 false로 초기화 된다 
 * int[] 값은 0으로 초기화 된다 
 
+### BIT
+* 1<<n : 2^n
+* i&(1<<j) : 계산 결과는 i의 j번째 비트가 1인지 아닌지 의미한다
+
 ### 자주사용되는 변수명
 * start(s) end(e)
 * from to
