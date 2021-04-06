@@ -82,7 +82,7 @@ for (int i=1; i<=N; i++) {
 
 ## 탐색
 * 깊이 우선탐색 (DFS) 
-<pre><code>
+
 STACK s
 visited[] <- false
 DFS(v)
@@ -94,7 +94,7 @@ DFS(v)
             FOR each w in adj (v)
                 IF NOT visited[w]
                 push(s,w)
-</code></pre>
+
 * 너비 우선탐색 (BFS) 
 * 0-1 BFS [dfs vs 01bfs vs 다익스트라](https://developingbear.tistory.com/141)
 * 0-1 BFS 시간 복잡도 O(E+V) [click](https://codeforces.com/blog/entry/22276)
