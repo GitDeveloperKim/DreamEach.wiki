@@ -41,8 +41,11 @@ public class Test {
 힙이란? [click](https://gmlwjd9405.github.io/2018/05/10/data-structure-heap.html)
 
 ### 셋 (SET)
+* HashSet
 
 ### 맵 (MAP)
+* HashMap
+* [my_code](https://github.com/GitDeveloperKim/DreamEach/commit/217edd0d93d3cf55ba955e0b8e2d0a74d7b8b99b)
 
 ### Sparse Table
 * [click](http://blog.naver.com/PostView.nhn?blogId=kks227&logNo=220793361738&categoryNo=299&parentCategoryNo=0&viewDate=&currentPage=9&postListTopCurrentPage=1&from=postList)
