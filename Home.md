@@ -30,6 +30,10 @@ Welcome to the DreamEach wiki!
 
 ### 타입변환 
 * int -> long
+* 1000_000_007의 의미는 10억이 넘는 최소의 소수 
+* 결국 연산할때 MOD연산을 해주고 결과값도 MOD를 해주는게 좋다 
+* [refer](https://m.blog.naver.com/PostView.nhn?blogId=ndb796&logNo=221233586932&proxyReferer=https:%2F%2Fwww.google.co.kr%2F)
+* [refer](https://velog.io/@madpotato1713/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0-%EC%A0%84%EB%9E%B5-Chapter-08-TILING2C-wyk55duvhy)
 
 ### 컴퓨터 사이언스 이론 
 * 발머의 피크 이론이란, 프로그래머의 혈중 알콜 농도가 0.129%~0.138% 사이일 때 초인적인 코딩 실력을 발휘한다는 이론이다. [click](https://2jinishappy.tistory.com/155)
