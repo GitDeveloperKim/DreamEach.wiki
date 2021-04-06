@@ -25,8 +25,8 @@ Welcome to the DreamEach wiki!
 * u v w
 * answer
 * visited[], d[], Arr[], input[] 
-* Tree, Node Point Edge Graph
-* adj
+* Tree, Node, Point, Edge, Graph
+* adj, mat
 
 ### 타입변환 
 * int -> long
