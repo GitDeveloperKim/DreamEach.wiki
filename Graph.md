@@ -73,6 +73,12 @@ while (!q.empty()) {
 </pre></code>
 * [백준 2252](https://www.acmicpc.net/problem/2252)
 * [백준 1766](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/topologysort/baekjoon1766/Main.java)
+* 만약 bfs 를 돌았는데 indegree값이 0이 아닌 값이 남아있다 -> 사이클 생긴것 
+<pre><code>
+for (int i=1; i<=N; i++) {				
+    cycle += indegree[i];    // indegree가 0이 아닌 수가 남아있다? -> 위상정렬 다 못돌린것 -> 사이클 체크 	
+}
+</code></pre>
 
 ## 탐색
 * 깊이 우선탐색 (DFS) 
