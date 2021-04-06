@@ -22,8 +22,11 @@ Welcome to the DreamEach wiki!
 * from to
 * cur next
 * left(l) right(r)
+* u v w
 * answer
-* Tree Visited Arr Node Point Edge Graph
+* visited[], d[], Arr[], input[] 
+* Tree, Node Point Edge Graph
+* adj
 
 ### 타입변환 
 * int -> long
