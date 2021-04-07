@@ -50,7 +50,7 @@ public class Test {
 1) add()
 2) remove()
 3) size()
-4) contains()
+4) boolean contains(Object o)
 5) isEmpty()
 
 ### 맵 (MAP)
