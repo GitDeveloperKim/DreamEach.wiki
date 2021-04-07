@@ -61,7 +61,7 @@ public class Main {
 * [lis의 길이 구하기 최적화](https://jason9319.tistory.com/113)
 * [백준 2352 문제](https://www.acmicpc.net/problem/2352)
 * [백준 2352 풀이](https://yolo2429.tistory.com/290)
-
+* [lis 개념](https://blog.naver.com/music4537/222285822719)
 <pre><code>
 n = Integer.parseInt(br.readLine());
 		
