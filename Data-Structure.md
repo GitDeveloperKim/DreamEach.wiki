@@ -53,6 +53,8 @@ public class Test {
 4) boolean contains(Object o)
 5) isEmpty()
 
+[백준 2776 암기왕](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/hash/baekjoon2776/Main.java)
+
 ### 맵 (MAP)
 * HashMap
 * [my_code](https://github.com/GitDeveloperKim/DreamEach/commit/217edd0d93d3cf55ba955e0b8e2d0a74d7b8b99b)
