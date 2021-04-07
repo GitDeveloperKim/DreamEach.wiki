@@ -52,6 +52,7 @@ public class Test {
 3) size()
 4) boolean contains(Object o)
 5) isEmpty()
+6) iterator
 
 [백준 2776 암기왕](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/hash/baekjoon2776/Main.java)
 [refer](https://codechacha.com/ko/java-collections-hashset/)
@@ -68,10 +69,11 @@ public class Test {
 2) get()
 3) remove()
 4) isEmpty()
-5) keySet()
-6) values()
-7) containsKey()
-8) containsValue()
+5) keySet() : set 객체로 리턴
+6) values() : value를 Collection 객체로 리턴
+7) containsKey() : key가 존재하면 true 아니면 false
+8) containsValue() : key가 존재하면 true 아니면 false
+9) replace(k, v) : key의 value 인자로 전달된 value로 교체
 * [my_code](https://github.com/GitDeveloperKim/DreamEach/commit/217edd0d93d3cf55ba955e0b8e2d0a74d7b8b99b)
 * [refer](https://codechacha.com/ko/java-map-hashmap/)
 
