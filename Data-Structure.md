@@ -54,10 +54,26 @@ public class Test {
 5) isEmpty()
 
 [백준 2776 암기왕](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/hash/baekjoon2776/Main.java)
+[refer](https://codechacha.com/ko/java-collections-hashset/)
 
 ### 맵 (MAP)
 * HashMap
+- key와 value의 쌍으로 이루어진 데이터 보관
+- null key와 null value 모두 허용 
+- 내부적으로 데이터에 접근할 때 동기화를 보장하지 않는다 
+- 데이터의 순서를 보장하지 않는다 
+- 중복된 key 값을 허용하지 않지만, 중복된 값은 가질 수 있다
+
+1) put()
+2) get()
+3) remove()
+4) isEmpty()
+5) keySet()
+6) values()
+7) containsKey()
+8) containsValue()
 * [my_code](https://github.com/GitDeveloperKim/DreamEach/commit/217edd0d93d3cf55ba955e0b8e2d0a74d7b8b99b)
+* [refer](https://codechacha.com/ko/java-map-hashmap/)
 
 ### Sparse Table
 * [click](http://blog.naver.com/PostView.nhn?blogId=kks227&logNo=220793361738&categoryNo=299&parentCategoryNo=0&viewDate=&currentPage=9&postListTopCurrentPage=1&from=postList)
