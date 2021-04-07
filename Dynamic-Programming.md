@@ -97,7 +97,8 @@ sb.append(index+"\n");
 private static int lower_bound (int s, int e, int v) {
 	while (s < e) {
 		int mid = (s+e)/2;
-		if (dp[mid] >= v) {
+                // v 찾고자 하는 값, dp[mid] 배열에서 중앙값
+		if (v <= dp[mid]) {
 			e = mid;
 		} else {
 			s = mid+1;
