@@ -42,6 +42,16 @@ public class Test {
 
 ### 셋 (SET)
 * HashSet
+- 중복된 값을 허용하지 않는다
+- 순서를 보장하지 않는다 
+- null 값을 저장할 수 있다 
+- 내부적으로 HashMap을 사용하여 데이터 저장 
+
+1) add()
+2) remove()
+3) size()
+4) contains()
+5) isEmpty()
 
 ### 맵 (MAP)
 * HashMap
