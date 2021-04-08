@@ -41,8 +41,8 @@ public class Main {
 	
 	public static void main(String[] args) {
 		Scanner in = new Scanner (System.in);
-		N = in.nextInt();
-		K = in.nextInt();
+		N = in.nextInt();  // 보석의 개수
+		K = in.nextInt();  // 최대 용량
 		
 		for (int i = 1; i <= N; i++) {
 			w[i] = in.nextInt();  // 보석의 무게
