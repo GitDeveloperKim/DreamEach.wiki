@@ -28,7 +28,7 @@ import java.io.IOException;
 public static void main(String[] args) throws IOException {}
 
 // try with resources
-try (작성중) {
+try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
 
 } catch (IOException e) {
 
