@@ -34,7 +34,7 @@ private static int binarySearch_while (int s, int e, int target) {
 		    s = mid+1; // 우측 탐색
 		}
 	}
-	return e;  // end 리턴
+	return index;  // 값
 }
 </code></pre>
 
