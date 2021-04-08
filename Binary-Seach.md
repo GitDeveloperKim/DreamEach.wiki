@@ -38,6 +38,26 @@ private static int lower_bound (int s, int e, int v) {
 }
 </code></pre>
 
+* upper bound
+<pre><code>
+private static int upperBound(List data, int target) {
+    int begin = 0;
+    int end = data.size();
+    
+    while(begin < end) {
+    	int mid = (begin + end) / 2;
+        
+        if(data.get(mid) <= target) {
+        	begin = mid + 1;
+        }
+        else {
+        	end = mid;
+        }
+    }
+    return end;
+}
+</code></pre>
+
 ### 파라매트릭 서치
 
 
