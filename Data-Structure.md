@@ -65,6 +65,7 @@ public class Test {
 - 데이터의 순서를 보장하지 않는다 
 - 중복된 key 값을 허용하지 않지만, 중복된 값은 가질 수 있다
 - 속도가 O(1)로 매우빠르지만 순서가 필요한 경우에 TreeMap을 사용한다 (key기준 정렬)
+[refer](https://tomining.tistory.com/168)
 
 1) put()
 2) get()
