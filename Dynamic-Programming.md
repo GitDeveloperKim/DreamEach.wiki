@@ -38,8 +38,8 @@ public class Main {
 		K = in.nextInt();
 		
 		for (int i = 1; i <= N; i++) {
-			w[i] = in.nextInt();
-			v[i] = in.nextInt();
+			w[i] = in.nextInt();  // 보석의 무게
+			v[i] = in.nextInt();  // 보석의 가치
 		}
 				
 		for (int i = 1; i <= N; i++) {
