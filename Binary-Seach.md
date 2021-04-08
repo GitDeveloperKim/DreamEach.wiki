@@ -1,4 +1,3 @@
-### 파라매트릭 서치
 
 ### Binary Search
 * Binary Search에서 주의해야할 점은 while(left<=right)에서 등호를 꼭 붙여야 하는 것입니다.
@@ -19,7 +18,28 @@ public static int binarySearch (int [] arr, int start, int end, int value) {
 	} 
 	return result;
 }
+
+// while 을 이용한 binary search
 </code></pre>
+
+* low bound
+<pre><code>
+private static int lower_bound (int s, int e, int v) {
+	while (s < e) {
+		int mid = (s+e)/2;
+                // v 찾고자 하는 값, dp[mid] 배열에서 중앙값
+		if (v <= dp[mid]) {
+			e = mid;
+		} else {
+			s = mid+1;
+		}
+	}
+	return e;  // end 리턴
+}
+</code></pre>
+
+### 파라매트릭 서치
+
 
 ### 문제 풀이
 [백준2805 나무자르기](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon2805/Main.java)
