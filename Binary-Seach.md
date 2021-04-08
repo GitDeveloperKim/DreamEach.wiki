@@ -20,7 +20,6 @@ public static int binarySearch (int [] arr, int start, int end, int value) {
 }
 
 // while 을 이용한 binary search
-<pre><code>
 private static int binarySearch_while (int s, int e, int target) {
         int index;
         // 등호 기호가 들어가야한다
@@ -37,7 +36,6 @@ private static int binarySearch_while (int s, int e, int target) {
 	}
 	return e;  // end 리턴
 }
-</code></pre>
 </code></pre>
 
 * low bound
