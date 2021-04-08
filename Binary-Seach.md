@@ -24,11 +24,11 @@ public static int binarySearch (int [] arr, int start, int end, int value) {
 
 * low bound
 <pre><code>
-private static int lower_bound (int s, int e, int v) {
+private static int lower_bound (int s, int e, int target) {
 	while (s < e) {
 		int mid = (s+e)/2;
-                // v 찾고자 하는 값, dp[mid] 배열에서 중앙값
-		if (v <= dp[mid]) {
+                // target 찾고자 하는 값, dp[mid] 배열에서 중앙값
+		if (target <= dp[mid]) {
 			e = mid;
 		} else {
 			s = mid+1;
@@ -46,7 +46,7 @@ private static int upperBound(List data, int target) {
     
     while(begin < end) {
     	int mid = (begin + end) / 2;
-        
+        // 타겟 값 보다 search 값이 작거나 같다면
         if(data.get(mid) <= target) {
         	begin = mid + 1;
         }
