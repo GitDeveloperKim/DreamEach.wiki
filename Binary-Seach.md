@@ -21,13 +21,13 @@ public static int binarySearch (int [] arr, int start, int end, int value) {
 
 // while 을 이용한 binary search
 private static int binarySearch_while (int s, int e, int target) {
-        int index;
+        int index = -1;
         // 등호 기호가 들어가야한다
 	while (s <= e) {
 		int mid = (s+e)/2;
                 // target 찾고자 하는 값, dp[mid] 배열에서 중앙값
                 if (target == dp[mid]) {
-                    index = mid; // 찾음
+                    return mid; // 찾음
 		else if (target < dp[mid]) {
 		    e = mid;   // 좌측 탐색
 		} else if (target > dp[mid]){
