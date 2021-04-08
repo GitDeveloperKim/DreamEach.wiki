@@ -69,9 +69,9 @@ bw.close();   //스트림을 닫음
 - 출처 [click](https://blog.naver.com/ka28/221850826909)
 
 ## 입력이 붙어있는 문자열로 주어졌을 때 
-011 
-111 
-110 
+011   
+111   
+110   
 <pre><code>
 for (int i = 1; i <= N; i++) {
 	String temp = br.readLine();
