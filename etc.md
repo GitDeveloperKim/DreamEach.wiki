@@ -13,6 +13,11 @@
 - arr[ny][nx] // 반대로 넣어야 x,y 의미 
 
 ### 희소테이블 (sparse table)
+* sparse table 확인 필요 click
+* Sparse Table 에서 arr[i][j] = arr[ arr[i][j-1] ][j-1]
+* j 값은 총 log2(노드 수) 로 계산
+* 총 15칸 올라가야 한다면 (8칸 -> 4칸 -> 2칸 -> 1칸)
+* 메모리를 조금 더 사용하여 각 노드에 대하여 2^i 번 부모에 대한 정보를 기록 / 시간복잡도 O(MlogN)
 * [click](http://blog.naver.com/PostView.nhn?blogId=kks227&logNo=220793361738&categoryNo=299&parentCategoryNo=0&viewDate=&currentPage=9&postListTopCurrentPage=1&from=postList)
 * [click](https://onedaycoding.tistory.com/132)
 * [click](https://blog.naver.com/mym0404/222237545153)
