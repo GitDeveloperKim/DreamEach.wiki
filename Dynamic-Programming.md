@@ -22,9 +22,13 @@
 
 ### 냅색 문제 
 * 최적의 원리(Principle of Optimality) : 어떤 문제의 입력 사례의 최적해가 그 입력 사례를 분할한 부분 사례에 대한 최적해를 포함하고 있으면, 그 문제에 대하여 최적의 원리가 성립한다.
-* 보석이 무한할 때도 고려 -> 이전에 채웠던 것에 내 무게를 더한것과 이전에 구한 값과 비교하여 가치가 더 큰것을 택한다
+* 보석이 유한할 때  
+-> p[i-1,w]  // j-w[i] < 0 // 채울 용량이 없을 때 i번째 보석 안 넣고 이전 값 가져오기  
+-> max(v[i] + p[i-1][j-w[i]] , p[i-1][j])  // j-w[i] >=0 // i 번째 안 넣고 그대로 가져오는 것과 i번째 보석을 넣을때 비교    
+* 보석이 무한할 때 -> 이전에 채웠던 것에 내 무게를 더한 것과 이전에 구한 값과 비교하여 가치가 더 큰것을 택한다
 * d[i][j] = max(D[i][j-1],D[i][j-w[i]]+p[i]) // i번째 보석을 안쓰는 경우와 이전 값에 i번째 보석을 추가하는 것 비교
 [click](https://gsmesie692.tistory.com/113)
+[click](https://talistal.tistory.com/549)
 <pre><code>
 import java.util.Scanner;
 
@@ -32,7 +36,8 @@ public class Main {
 	public static int N,K;
 	public static int []w = new int[100000];
 	public static int []v = new int[100000];
-	public static int [][] d = new int [101][100001];
+	public static int [][] d = new int [101][100001]; 
+        // d[i,w] : i개의 보석이 있고 배낭의 무게한도가 w일때 최적의 이익
 	
 	public static void main(String[] args) {
 		Scanner in = new Scanner (System.in);
