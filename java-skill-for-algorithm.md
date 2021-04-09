@@ -120,9 +120,11 @@ answer.stream()
 </pre>
 
 
-## 자주쓰는 변수명, 함수명 
-* from, to
-* src, dst
+## 타입변환에 대하여... 
+* Integer.parseInt(string);
+* valueOf(Integer);
+* int 형 범위 -21억 ~ 21억
+* double
 
 ## 람다, sorting
 <pre><code>
