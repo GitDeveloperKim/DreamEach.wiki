@@ -62,7 +62,7 @@ static int solve(int a, int a_depth, int b, int b_depth){
 * 메모리를 조금 더 사용하여 각 노드에 대하여 2^i 번 부모에 대한 정보를 기록 / 시간복잡도 O(MlogN)
 * [백준 11438 lca2](https://www.acmicpc.net/problem/11438)
 
-<pre><code>
+<pre><code> //find_depth(1,1) 루트가 1번 노드, 깊이 1
 	public static void find_depth (int from, int depth) {
 		d[from] = depth;
 		
@@ -78,8 +78,8 @@ static int solve(int a, int a_depth, int b, int b_depth){
 
 <pre><code>
 	public static void make_parent ( ) {
-		for (int j = 1 ; j < k; j++) {
-			for (int i = 1; i<= N; i++) {
+		for (int j = 1 ; j < k; j++) {  // j먼저
+			for (int i = 1; i<= N; i++) {  // i번
 				parent[i][j] = parent[ parent[i][j-1] ] [j-1];// 점화식 적용
 			}
 		}
