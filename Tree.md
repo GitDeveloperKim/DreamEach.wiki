@@ -216,6 +216,8 @@ public static int kth (int node, int start, int end, int k) {
 #### 다차원 세그먼트 트리 (multidimensional segment tree)
 [click](http://www.secmem.org/blog/2019/11/15/2D-segment-tree/)
 ### 세그먼트 트리 with lazy propagation 
+* 일반 세그먼트와 달리 구간을 여러개 업데이트 해줘야 할때 적용
+* ex) 0-10 배열이 있을때 2-7 구간 1씩 증가, 3-10 구간 1씩 증가 
 [click](https://baeharam.github.io/posts/algorithm/lazy-propagation/)
 ### 세그먼트 트리 with dynamic 
 [click](http://www.secmem.org/blog/2019/09/18/persistent-segment-tree/)
