@@ -38,7 +38,7 @@ private static int binarySearch_while (int s, int e, int target) {
 }
 </code></pre>
 
-* low bound
+### low bound
 <pre><code>
 private static int lower_bound (int s, int e, int target) {
 	while (s < e) {
@@ -54,7 +54,7 @@ private static int lower_bound (int s, int e, int target) {
 }
 </code></pre>
 
-* upper bound
+### upper bound
 <pre><code>
 private static int upperBound(List data, int target) {
     int begin = 0;
