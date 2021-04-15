@@ -1,11 +1,13 @@
 ## Graph
 ## Vertex, Edge
-## 그래프 표현
+## 그래프 간선 표현
 * 인접 행렬 (Adjacent Matrix)
 * 인접 리스트 (Adjacent List)
 * 인접 셋 (Adjacency Set)
 * 간선의 배열 
-<pre><code>
+<pre><code>// 이중 리스트로 그래프 간선 표현하기 -> 메모리 최적으로 많이 사용된다
+// LinkedList 를 사용하면 순차적으로 검색하여 찾아가기때문에 시간초과
+// 따라서 ArrayList를 많이 사용
 // declare
 public static ArrayList < ArrayList < Integer > > graph;
 
