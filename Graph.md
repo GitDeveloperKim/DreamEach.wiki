@@ -1,8 +1,8 @@
 ## Graph
 ## Vertex, Edge
 ## 그래프 간선 표현
-* 인접 행렬 (Adjacent Matrix)
-* 인접 리스트 (Adjacent List)
+* 인접 행렬 (Adjacent Matrix) : 2차원 배열로 간단하게 표현, 메모리 낭비가 심하다
+* 인접 리스트 (Adjacent List) : List를 이용하여 메모리 낭비가 적다, 구현이 복잡
 * 인접 셋 (Adjacency Set)
 * 간선의 배열 
 <pre><code>// 이중 리스트로 그래프 간선 표현하기 -> 메모리 최적으로 많이 사용된다
