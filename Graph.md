@@ -188,11 +188,11 @@ public static void dijkstra (int src) {
                 continue;
 			
 	    for (int i = 0; i < mat.get(cur_node).size(); i++) {
-	    	    int next_node = mat.get(cur_node).get(i)[0];	//현재노드에서 다음 노드로 이동할때 cost
-		    int cost = mat.get(cur_node).get(i)[1];			//현재노드에서 다음 노드로 이동할때 cost
+	    	    int next_node = mat.get(cur_node).get(i)[0];//현재노드에서 다음 노드로 이동할때 cost
+		    int cost = mat.get(cur_node).get(i)[1];	//현재노드에서 다음 노드로 이동할때 cost
 		    if (d[next_node] > cost + cur_dist) {
-			d[next_node] = cost + cur_dist;				//최단거리 배열 업데이트 
-			path [next_node] = cur_node;				// 정답 출력을 위 next_node 최단거리를 위한 cur_node 인덱스 저장  
+			d[next_node] = cost + cur_dist;		//최단거리 배열 업데이트 
+			path [next_node] = cur_node;		// 정답 출력을 위 next_node 최단거리를 위한 cur_node 인덱스 저장, 끝점에서 거꾸로 추적할 수 있다  
 			pq.add(new int[] {next_node, d[next_node]}); // 다음노드 큐에 넣기 
 		    }
 	    }
