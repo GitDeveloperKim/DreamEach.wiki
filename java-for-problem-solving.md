@@ -26,7 +26,10 @@ import java.io.OutputStreamWriter;
 <pre><code>
 import java.io.IOException; 
 public static void main(String[] args) throws IOException {}
+</code></pre>
 
+*try with resources 사용
+<pre><code>
 // try with resources
 try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
 
