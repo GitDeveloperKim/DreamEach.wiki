@@ -1,4 +1,5 @@
 ## log2(x) 구하기 
+- 트리의 배열 크기 잡을 때나 높이를 구할 때 유용함
 <pre><code>
 public static int my_log (int x) {
 	return (int)Math.ceil(Math.log10(x)/Math.log10(2));
