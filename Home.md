@@ -35,5 +35,18 @@
 * [refer](https://m.blog.naver.com/PostView.nhn?blogId=ndb796&logNo=221233586932&proxyReferer=https:%2F%2Fwww.google.co.kr%2F)
 * [refer](https://velog.io/@madpotato1713/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0-%EC%A0%84%EB%9E%B5-Chapter-08-TILING2C-wyk55duvhy)
 
+### 구현 
+dx = {0, -1, 0, 1} // 동서남북  
+dy = {1, 0, -1, 0}  
+  
+public static int[] Dx = new int[]{-2, -2, -1, -1, 1, 1, 2, 2}; // 체스 말  
+public static int[] Dy = new int[]{1, -1, 2, -2, 2, -2, 1, -1};  
+
+x,y = 2,2 // 현재 위치  
+ 
+nx = x + dx[i]  
+ny = y + dy[i]  
+arr[ny][nx] // 반대로 넣어야 x,y 의미  
+
 ### 컴퓨터 사이언스 이론 
 * 발머의 피크 이론이란, 프로그래머의 혈중 알콜 농도가 0.129%~0.138% 사이일 때 초인적인 코딩 실력을 발휘한다는 이론이다. [click](https://2jinishappy.tistory.com/155)
