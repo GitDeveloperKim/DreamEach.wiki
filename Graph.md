@@ -28,7 +28,7 @@ for (int i = 0; i < M; i++) {
 }
 </code></pre>
 
-## 위상정렬 (Topological Sort)
+## 위상정렬 (Topological Sort) -> O(V+E)
 * 순환하지 않는 방향그래프에서 사용 (DAG: Direct Acyclic Graph)
 * 여러가지 답이 존재 
 * 모든 원소를 방문하기 전에 큐가 빈다면 사이클이 존재한다고 판단 
@@ -83,8 +83,8 @@ for (int i=1; i<=N; i++) {
 </code></pre>
 
 ## 탐색
-* 깊이 우선탐색 (DFS) 
-* 너비 우선탐색 (BFS) 
+* 깊이 우선탐색 (DFS) -> O(N^2) ?확인필요
+* 너비 우선탐색 (BFS) -> O(V+E) ?확인필요
 * 0-1 BFS [dfs vs 01bfs vs 다익스트라](https://developingbear.tistory.com/141)
 * 0-1 BFS 시간 복잡도 O(E+V) [click](https://codeforces.com/blog/entry/22276)
 * 0-1 BFS 코드 
@@ -129,19 +129,18 @@ public static int bfs () {
 * Prime
 * Kruskal
 
-## 최단 경로
-### 최단 거리 알고리즘 유형
-- 비가중 그래프에서의 최단 경로
-- 가중 그래프 
+## 최단 경로 찾기
+### 최단 거리 알고리즘 문제유형
+- 비가중 그래프에서 최단 경로
+- 가중 그래프에서 최단경로
 ### 최단 경로 알고리즘의 응용 
 - 한곳에서 다른 곳으로 이동하는 가장 빠른길 찾기 
 - 한 도시에서 다른 도시로 데이터를 보내거나 이동하는 가장 경제적인 방법 찾기 
 ### 간선의 가중치가 있는 그래프에서 두 정점 사이의 경로들 중에 간선의 가중치의 합이 최소인 경로
 
-### 다익스트라 (Dijkstra)
+### 다익스트라 (Dijkstra) -> O(ElogV)
 [나무위키 다익스트라 알고리즘](https://namu.wiki/w/%EB%8B%A4%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 - [다익스트라 최적화](https://justicehui.github.io/2018/08/30/DijkstraOpt/)
-- O(ElogV)
 1. 출발 노드 설정 
 2. 최단 거리 테이블 초기화(무한대)
 3. 방문하지 않은 노드 중에서 최단거리가 가장 짧은 노드 선택
@@ -243,7 +242,7 @@ for (Node node : arr) {
 System.out.println(answer);
 </code></pre>
 
-### 벨만-포드 (Bellman-Ford)
+### 벨만-포드 (Bellman-Ford) -> O(VE)
 1) 모든 간선이 양수인 경우
 2) 음수 간선이 있는 경우
     1. 음수 간선 순환은 없는 경우
@@ -267,7 +266,7 @@ System.out.println(answer);
    - 매번 모든 간선을 전부 확인 
    - 음수 간선 순환 탐지
 
-### 플로이드-워셜 (Floyd-Warshall)
+### 플로이드-워셜 (Floyd-Warshall) -> O(N^3)
 * 모든 노드에서 다른 모든 노드까지의 최단경로를 모두 계산 
 * 단계별로 거쳐가는 노드를 기준으로 알고리즘을 수행
 * 매 단계마다 방문하지 않은 노드 중에 최단 거리를 갖는 노드를 찾는 과정이 필요없다
