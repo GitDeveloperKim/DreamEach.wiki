@@ -17,16 +17,20 @@
 * if ((num & 1) == 0) : 짝수 홀수 판단, 나머지 연산자보다 효율이 좋다 
 * 비트 연산자 ^를 두번 연산하면 처음 값을 반환 
 
-### 자주사용되는 변수명
-* start(s) end(e)
-* from to
-* cur next
-* left(l) right(r)
-* u v w
-* answer
-* visited[], d[], Arr[], input[] 
-* Tree, Node, Point, Edge, Graph
-* adj, mat
+### 자주사용되는 변수명 (명명 규칙)
+- 코딩문제 풀때 이름짓는데 시간을 줄이고자 함 
+* start(s) end(e) // 세그먼트 트리 탐색 범위 (트리 타고 들어가는 변수)
+* left(l) right(r) // 세그먼트 트리 찾고자 하는 구간 (고정된 값)
+* from to // 현재 위치, 다음 위치
+* cur next // 현재 노드, 다음 노드
+* u v w // u->v로 가는 가중치w
+* answer // 정답 출력 
+* visited[], d[], Arr[], input[], str[] // 인풋값
+* Tree, Node, Point, Edge, Graph // 클래스 이름
+* adj, mat, topology // 인접 행렬
+* Queue q // 큐
+* PriorityQueue pq // priority queue
+
 
 ### 타입변환 
 * int -> long
