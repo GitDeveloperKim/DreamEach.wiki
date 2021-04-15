@@ -117,6 +117,7 @@ int [] arr = Arrays.stream(br.readLine().split(" "))
 <code> 
 // ....
 // answer 는 리스트, ArrayList형
+// 정렬하여 출력하기
 answer.stream()
 	.sorted()
 	.forEach(d->System.out.print(d+" "));
