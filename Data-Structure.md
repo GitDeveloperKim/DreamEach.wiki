@@ -17,7 +17,7 @@ while(!q.isEmpty) {
 }
 </code></pre>
 ### 연결 리스트 (Linked list)
-
+- TBD  
 ### 이중연결 리스트 (Doubly Linked List)
 * 0-1 bfs에 응용
 * add, put, offer : deque의 first, last 요소 삽입
