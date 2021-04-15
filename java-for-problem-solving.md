@@ -9,7 +9,7 @@ int a = in.nextInt();
 <pre><code>
 int a = 100;
 double d = 1.1234567;
-String str = String.format("문자열 서식: %05d", a);
+String str = String.format("문자열 서식: %05d", a); // string 으로 만들기
 System.out.printf("%5d \n", a); // 자동 개행 안됨
 System.out.printf("%.3f\n", d); // %.nf 소수점 아래 n번째 자리까지 출력 (반올림)
 </code></pre>
