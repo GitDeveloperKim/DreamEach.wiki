@@ -47,8 +47,8 @@ int i = Integer.parseInt(br.readLine()); //Int
 String [] str = br.readLine().split(" "); // 띄어쓰기로 스트링 저장 
 </code></pre>
 
-* StringTokenizer 사용법 
-- StringTokenizer는 line단위로 갱신해줘야함
+* StringTokenizer 사용법  
+StringTokenizer는 line단위로 갱신해줘야함
 <pre><code>
 StringTokenizer st = new StringTokenizer(br.readLine()); //StringTokenizer인자값에 입력 문자열 넣음
 int a = Integer.parseInt(st.nextToken()); //첫번째 호출
