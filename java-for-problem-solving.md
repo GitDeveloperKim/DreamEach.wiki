@@ -63,8 +63,8 @@ StringBuffer 가변 스트링, 동기화가 필요한 연산에 사용, 느림
 [click](https://blog.naver.com/dktmrorl/222127302924)  
 
 * BufferedWriter 사용법
-- BufferedWriter의 경우 버퍼를 잡아놓았기 때문에 반드시 flush() / close () 를 반드시 호출해 주어 뒤처리를 해주어야 한다. 
-- 자동 개행 기능이 없기 떄문에 개행을 해주어야 할 경우에는 \n를 통해 따로 처리해 주어야 한다.
+BufferedWriter의 경우 버퍼를 잡아놓았기 때문에 반드시 flush() / close () 를 반드시 호출해 주어 뒤처리를 해주어야 한다.  
+자동 개행 기능이 없기 떄문에 개행을 해주어야 할 경우에는 \n를 통해 따로 처리해 주어야 한다.  
 <pre><code>
 BufferedWriter bw = new BufferedWriter(new OutputStreamWriter(System.out));   //할당된 버퍼에 값 넣어주기
 StringBuilder s = "abcdefg";   // 출력할 문자열
