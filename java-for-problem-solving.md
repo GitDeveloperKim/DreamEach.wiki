@@ -56,7 +56,11 @@ int b = Integer.parseInt(st.nextToken()); //두번째 호출
 String array[] = s.split(" "); //공백마다 데이터 끊어서 배열에 넣음
 </code></pre>
 
-* String vs StringBuilder vs StringBuffer [click](https://blog.naver.com/dktmrorl/222127302924)
+* String vs StringBuilder vs StringBuffer  
+String 비가변 스트링
+StringBuilder 가변 스트링, 빠름
+StringBuffer 가변 스트링, 동기화가 필요한 연산에 사용, 느림
+[click](https://blog.naver.com/dktmrorl/222127302924)
 
 * BufferedWriter 사용법
 - BufferedWriter의 경우 버퍼를 잡아놓았기 때문에 반드시 flush() / close () 를 반드시 호출해 주어 뒤처리를 해주어야 한다. 
