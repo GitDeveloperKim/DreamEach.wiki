@@ -11,7 +11,8 @@
 * [click](https://blog.naver.com/mym0404/222237545153)
 
 ### 스위핑 
-
+- TBD
+- [백준 2170](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/sweeping/baekjoon2170/Main.java)
 
 ### 투포인터
 * 리스트에 순차적으로 접근해야 할 때 두개의 점의 위치를 기록하면서 처리하는 알고리즘 
