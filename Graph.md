@@ -138,7 +138,7 @@ public static int bfs () {
 - 한 도시에서 다른 도시로 데이터를 보내거나 이동하는 가장 경제적인 방법 찾기 
 ### 간선의 가중치가 있는 그래프에서 두 정점 사이의 경로들 중에 간선의 가중치의 합이 최소인 경로
 
-### 다익스트라 (Dijkstra) -> O(ElogV)
+## 다익스트라 (Dijkstra) -> O(ElogV)
 [나무위키 다익스트라 알고리즘](https://namu.wiki/w/%EB%8B%A4%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 - [다익스트라 최적화](https://justicehui.github.io/2018/08/30/DijkstraOpt/)
 1. 출발 노드 설정 
@@ -200,7 +200,7 @@ public static void dijkstra (int src) {
 </code></pre>
 [백준 1719](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/dijkstra/baekjoon1719/Main.java)
 
-### 크루스컬 (Kruskal)
+## 크루스컬 (Kruskal)
 * 사이클 판별 알고리즘 
 1. 각 간선을 하나씩 확인함 두 노드의 루트 노드를 확인
    1) 루트 노드가 서로 다르다면 두 노드에 대하여 합집합(Union) 연산을 수행
@@ -242,7 +242,7 @@ for (Node node : arr) {
 System.out.println(answer);
 </code></pre>
 
-### 벨만-포드 (Bellman-Ford) -> O(VE)
+## 벨만-포드 (Bellman-Ford) -> O(VE)
 1) 모든 간선이 양수인 경우
 2) 음수 간선이 있는 경우
     1. 음수 간선 순환은 없는 경우
@@ -258,7 +258,7 @@ System.out.println(answer);
 * 만약 음수 간선 순환이 발생하는지 체크하고 싶다면 3번의 과정을 한번 더 수행 
 * 이때 최단 거리 테이블이 갱신 된다면 음수 간선 순환이 존재 
 
-#### 벨만 포드 알고리즘 vs 다익스트라 알고리즘 
+### 벨만 포드 알고리즘 vs 다익스트라 알고리즘 
 * 다익스트라 알고리즘 
    - 매번 방문하지 않은 노드 중에서 최단 거리가 가장 짧은 노드를 선택
    - 음수간선이 있으면 사용 불가
@@ -266,7 +266,7 @@ System.out.println(answer);
    - 매번 모든 간선을 전부 확인 
    - 음수 간선 순환 탐지
 
-### 플로이드-워셜 (Floyd-Warshall) -> O(N^3)
+## 플로이드-워셜 (Floyd-Warshall) -> O(N^3)
 * 모든 노드에서 다른 모든 노드까지의 최단경로를 모두 계산 
 * 단계별로 거쳐가는 노드를 기준으로 알고리즘을 수행
 * 매 단계마다 방문하지 않은 노드 중에 최단 거리를 갖는 노드를 찾는 과정이 필요없다
