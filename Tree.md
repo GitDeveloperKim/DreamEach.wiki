@@ -230,9 +230,9 @@ public static int kth (int node, int start, int end, int k) {
 ### Fenwick Tree
 백준 이론 설명 [click](https://www.acmicpc.net/blog/view/21)
 
-### 머지 소트 트리 
-[click](https://blog.naver.com/kks227/221400656663)
-[reference](https://yeoulcoding.tistory.com/130)
+### ~머지 소트 트리~  
+[click](https://blog.naver.com/kks227/221400656663)  
+[reference](https://yeoulcoding.tistory.com/130)  
 
 <pre>
 <code>public ArrayList<Integer>init (int left, int right, int pos) {
