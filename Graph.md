@@ -114,9 +114,9 @@ public static int bfs () {
 			
 			visited[ny][nx] = true;
 			if (input[ny][nx] == 1) {
-				dq.addLast(new Node(nx,ny,answer+input[ny][nx]));
+				dq.addLast(new Node(nx,ny,answer+input[ny][nx]));  // 1을 맨 뒤에 넣는다
 			} else {
-				dq.addFirst(new Node(nx,ny,answer+input[ny][nx]));
+				dq.addFirst(new Node(nx,ny,answer+input[ny][nx])); // 0을 맨 앞에 넣어 먼저 꺼낸다
 			}
 		}
 	}
