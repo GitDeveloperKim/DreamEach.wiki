@@ -1,4 +1,4 @@
-한 주에 3개씩만 풀자!!
+한 주에 5개씩만 풀자!!
 
 ### 코딩에 참고하면 좋은 것들
 * [google code style](https://code.google.com/p/google-styleguide/)
