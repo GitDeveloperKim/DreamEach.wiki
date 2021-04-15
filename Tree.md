@@ -97,6 +97,9 @@ int find_lca(int a, int b) {
     // a의 depth를 b에 맞춘다
     int diff = depth[a] - depth[b];
     int m = 0;
+
+    // 예를 들어 13만큼 올라가야 한다면 이것을 이진수로 표현, 1101(2)이므로 
+    // 1인 곳을 탐색할 때 마다 sparse 테이블의 높이 값을 증가 시키면 된다
     while (diff) {
         if (diff & 1) {
             a = parent[a][m];
