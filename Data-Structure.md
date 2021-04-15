@@ -1,8 +1,7 @@
 ### 스택 (Stack) 
-push : 맨 마지막 위치에 원소를 넣는다.
-pop : 맨 마지막 위치의 원소를 반환한다.
-<pre><code>
-public static Stack<Integer> stack = new Stack<>(); // declare
+push : 맨 마지막 위치에 원소를 넣는다.  
+pop : 맨 마지막 위치의 원소를 반환한다.  
+<pre><code>public static Stack<Integer> stack = new Stack<>(); // declare
 stack.isEmpty() // 스택이 비어있는지 확인
 stack.pop() // 스택의 끝을 꺼내 반환
 stack.size() // 스택 크기 반환 
@@ -11,8 +10,7 @@ stack.push(x); // 스택에 integer x 푸쉬
 </code></pre>
 
 ### 큐 (Queue)
-<pre><code>
-Queue<Integer> q = new LinkedList<Integer>();
+<pre><code>Queue<Integer> q = new LinkedList<Integer>();
 q.add(1);
 while(!q.isEmpty) {
     int temp = q.poll();
@@ -21,6 +19,7 @@ while(!q.isEmpty) {
 ### 연결 리스트 (Linked list)
 
 ### 이중연결 리스트 (Doubly Linked List)
+* 0-1 bfs에 응용
 * add, put, offer : deque의 first, last 요소 삽입
 * addFirst(E e)
 * addLast (E e)
@@ -74,7 +73,7 @@ public class Test {
 - 내부적으로 데이터에 접근할 때 동기화를 보장하지 않는다 
 - 데이터의 순서를 보장하지 않는다 
 - 중복된 key 값을 허용하지 않지만, 중복된 값은 가질 수 있다
-- 속도가 O(1)로 매우빠르지만 순서가 필요한 경우에 <b>TreeMap</b>을 사용한다 (key기준 정렬)
+- 속도가 O(1)로 매우빠르지만 <b>순서가 필요한 경우에 TreeMap</b>을 사용한다 (key기준 정렬)
 [refer](https://tomining.tistory.com/168)
 
 1) put()
