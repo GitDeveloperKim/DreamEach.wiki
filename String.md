@@ -1,6 +1,7 @@
 - 삼성보단 카카오 라인에서 많이 출제 (이것이 취업을 위한 코딩테스트다 발췌)  
 ## 카프-라빈 (karp-rabin)
 * 해시값을 이용한 문자열 매칭 알고리즘 
+* [나동빈 블로그](https://blog.naver.com/PostView.nhn?blogId=ndb796&logNo=221240679247&redirect=Dlog&widgetTypeCall=true&directAccess=false)
 
 ## KMP 
 - TBD
