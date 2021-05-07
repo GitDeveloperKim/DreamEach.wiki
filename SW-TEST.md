@@ -1,3 +1,5 @@
+## unit test 
+
 ### JUnit 환경 설정 
 
 ### JUNIT
@@ -6,5 +8,9 @@
 
 ### python unittest
 
-### test methodology
+## 테스트 기법 (test methodology)
 * 스모크 테스트 : 
+
+## TDD
+
+## refactoring
