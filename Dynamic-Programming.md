@@ -140,3 +140,4 @@ private static int upperBound(List<Integer> data, int target) {
 * [최적화](https://koosaga.com/245)
 * [wiki](https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%9E%A5_%EA%B3%B5%ED%86%B5_%EB%B6%80%EB%B6%84_%EC%88%98%EC%97%B4)
 * [1차원배열 최적화](https://sexycoder.tistory.com/93)
+* [topdown/bottomup 구현](https://aerocode.net/253)
