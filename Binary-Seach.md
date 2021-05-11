@@ -56,7 +56,7 @@ private static int lower_bound (int s, int e, int target) {
 
 ### upper bound
 <pre><code>
-private static int upperBound(List data, int target) {
+private static int upperBound(List<Integer> data, int target) {
     int begin = 0;
     int end = data.size();
     
