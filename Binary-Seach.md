@@ -58,7 +58,7 @@ private static int lower_bound (int s, int e, int target) {
 <pre><code>
 private static int upperBound(List<Integer> data, int target) {
     int begin = 0;
-    int end = data.size();
+    int end = data.size()-1;
     
     while(begin < end) {
     	int mid = (begin + end) / 2;
