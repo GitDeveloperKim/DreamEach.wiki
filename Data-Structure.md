@@ -76,8 +76,8 @@ public class Test {
 - 속도가 O(1)로 매우빠르지만 <b>순서가 필요한 경우에 TreeMap</b>을 사용한다 (key기준 정렬)
 [refer](https://tomining.tistory.com/168)
 
-1) put()
-2) get()
+1) put(key, value) // 입력
+2) get(key) // 출력
 3) remove()
 4) isEmpty()
 5) keySet() : set 객체로 리턴
