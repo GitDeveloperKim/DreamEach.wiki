@@ -28,7 +28,8 @@ import java.io.IOException;
 public static void main(String[] args) throws IOException {}
 </code></pre>
 
-* try with resources 사용
+* try with resources 사용  
+[example](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/sweeping/baekjoon2170/Main.java)
 <pre><code>
 // try with resources
 try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
