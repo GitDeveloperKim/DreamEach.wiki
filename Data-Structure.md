@@ -82,8 +82,8 @@ public class Test {
 4) isEmpty()
 5) keySet() : set 객체로 리턴
 6) values() : value를 Collection 객체로 리턴
-7) containsKey() : key가 존재하면 true 아니면 false
-8) containsValue() : key가 존재하면 true 아니면 false
+7) containsKey(key) : key가 존재하면 true 아니면 false
+8) containsValue(value) : value가 존재하면 true 아니면 false
 9) replace(k, v) : key의 value 인자로 전달된 value로 교체
 * [my_code](https://github.com/GitDeveloperKim/DreamEach/commit/217edd0d93d3cf55ba955e0b8e2d0a74d7b8b99b)
 * [refer](https://codechacha.com/ko/java-map-hashmap/)
