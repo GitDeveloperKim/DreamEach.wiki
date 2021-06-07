@@ -283,6 +283,8 @@ public ArrayList<Integer> merge(ArrayList<Integer> leftArr, ArrayList<Integer> r
 좀 더 쉬운 말로, 정점u에 대한 상태가 인접 정점 v의 상태를 사용해서 점화식이 세워진다면, dp를 적용할 수 있다.  
 트리에선 좀 특수하게, 정점 u의 상태가 인접 정점 v의 상태나 루트의 상태로  정의 된다면 dp를 적용할 수 있다.  
 정점 u를 루트로 하는 서브트리에 대한 상태를 묻는 문제가 자주 나온다.  
+dp는 보통 선형으로 이루어진 공간에서 이루어졌지만, 트리는 비선형 구조입니다. 트리에서 dp를 하기 전에, 탐색 순서를 미리 정해주는 것이 일반적입니다.  
+탐색 순서를 정하는 것은 dfs를 돌면서 나오는 트리, 즉 dfs tree를 기준으로 합니다.  
 [reference](https://acm-iupc.tistory.com/entry/%ED%8A%B8%EB%A6%AC%EC%99%80-dp)  
 [reroot](https://suuntree.tistory.com/144?category=816575)  
 
