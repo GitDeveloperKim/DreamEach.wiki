@@ -276,3 +276,9 @@ public ArrayList<Integer> merge(ArrayList<Integer> leftArr, ArrayList<Integer> r
 }
 </code>
 </pre>
+
+### 트리 dp
+* 트리 구조(root)를 바꾸면서 백트래킹하여 정답 구하는 re-rooting 
+[click](https://acm-iupc.tistory.com/entry/%ED%8A%B8%EB%A6%AC%EC%99%80-dp)  
+[click](https://justicehui.github.io/hard-algorithm/2019/01/18/treeDP/)  
+[click](https://chanhuiseok.github.io/posts/algo-56/)
