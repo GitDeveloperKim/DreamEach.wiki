@@ -284,6 +284,7 @@ public ArrayList<Integer> merge(ArrayList<Integer> leftArr, ArrayList<Integer> r
 트리에선 좀 특수하게, 정점 u의 상태가 인접 정점 v의 상태나 루트의 상태로  정의 된다면 dp를 적용할 수 있다.  
 정점 u를 루트로 하는 서브트리에 대한 상태를 묻는 문제가 자주 나온다.  
 [reference](https://acm-iupc.tistory.com/entry/%ED%8A%B8%EB%A6%AC%EC%99%80-dp)  
+[reroot](https://suuntree.tistory.com/144?category=816575)  
 
 * 트리 구조(root)를 바꾸면서 백트래킹하여 정답 구하는 re-rooting  
 [click](https://acm-iupc.tistory.com/entry/%ED%8A%B8%EB%A6%AC%EC%99%80-dp)  
