@@ -315,4 +315,5 @@ System.out.println(answer);
 </code></pre>
 
 ### A* 알고리즘 
-[wiki](https://ko.wikipedia.org/wiki/A*_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)  
+[wiki](https://ko.wikipedia.org/wiki/A*_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)   
+[blog](http://www.aistudy.com/heuristic/A_star.htm)
