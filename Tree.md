@@ -17,7 +17,8 @@
 - [백준 5639](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/tree/baekjoon5639/Main.java)
 
 ### 트리의 지름 
-- TBD
+- 트리의 지름은 두 노드 간 경로의 길이 중 최댓값이다. 
+- TBD 
 
 ### LCA (lowest Common Acestor)
 #### 필요 자료구조 
