@@ -5,6 +5,29 @@
 * 인접 리스트 (Adjacent List) : List를 이용하여 메모리 낭비가 적다, 구현이 복잡
 * 인접 셋 (Adjacency Set)
 * 간선의 배열 
+<pre><code>// list 배열로 그래프 간선 표현하기 -> 어느 한쪽이 고정되어 있을 때 많이 사용 
+// declare
+public static ArrayList< Node > g [];
+
+//init
+g = new ArrayList[N+1];
+for (int i = 0;i <= N; i++) {
+    g[i] = new ArrayList<>();
+}
+
+//input
+for (int e = 1; e <= E; e++) {
+    st = new StringTokenizer(br.readLine());
+    int a = Integer.parseInt(st.nextToken());
+    int b = Integer.parseInt(st.nextToken());
+    int c = Integer.parseInt(st.nextToken());
+			
+// 무방향 그래프 
+    g[a].add(new Node(b,c));
+    g[b].add(new Node(a,c));
+}
+</code></pre>
+
 <pre><code>// 이중 리스트로 그래프 간선 표현하기 -> 메모리 최적으로 많이 사용된다
 // LinkedList 를 사용하면 순차적으로 검색하여 찾아가기때문에 시간초과
 // 따라서 ArrayList를 많이 사용
