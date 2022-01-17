@@ -269,8 +269,8 @@ for (int i = 1; i <= V; i++) {
 </pre>
 
 ## 최소비용신장트리 (MST: Minimum Spanning Tree)
-* Prime
-* Kruskal
+* Prim -> O(n+mlogm)
+* Kruskal -> O(mlogm)
 
 ### 크루스컬 (Kruskal)
 * 사이클 판별 알고리즘 
