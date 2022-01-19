@@ -1,5 +1,8 @@
 ## Graph
-## Vertex, Edge
+### 용어 설명 
+- Vertex : 정점  
+- Edge : 간선  
+- DAG(Directed Acyclic Graph) : 싸이클이 없는 유향그래프  
 ## 그래프 간선 표현
 * 인접 행렬 (Adjacent Matrix) : 2차원 배열로 간단하게 표현, 메모리 낭비가 심하다
 * 인접 리스트 (Adjacent List) : List를 이용하여 메모리 낭비가 적다, 구현이 복잡
