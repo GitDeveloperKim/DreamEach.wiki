@@ -296,6 +296,10 @@ for (int i = 1; i <= V; i++) {
 </code>
 </pre>
 
+### A* 알고리즘 
+[wiki](https://ko.wikipedia.org/wiki/A*_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)   
+[blog](http://www.aistudy.com/heuristic/A_star.htm)  
+
 ## 최소비용신장트리 (MST: Minimum Spanning Tree)
 * 신장 트리는 어떤 그래프의 부분 그래프로 그래프의 모든 노드와 간선 일부를 포함하여 모든 노드간에 경로가 존재하는것
 * 연결그래프이며 사이클이 없다
@@ -346,6 +350,3 @@ for (Node node : arr) {
 System.out.println(answer);
 </code></pre>
 
-### A* 알고리즘 
-[wiki](https://ko.wikipedia.org/wiki/A*_%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)   
-[blog](http://www.aistudy.com/heuristic/A_star.htm)
