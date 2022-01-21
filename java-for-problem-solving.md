@@ -41,8 +41,8 @@ try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
 
 * 파일로부터 input 받는 법 
 <pre><code> public static void main(String[] args) throws FileNotFoundException {
-    System.setIn(new FileInputStream("C:filePath.txt")); 
-}</pre></code>
+    System.setIn(new FileInputStream("C:\\filePath.txt")); 
+}</code></pre>
 
 [출처](https://zereight.tistory.com/384)  
 
