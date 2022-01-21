@@ -44,7 +44,7 @@ try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
     System.setIn(new FileInputStream("C:\\filePath.txt")); 
 }</code></pre>
 
-[출처](https://zereight.tistory.com/384)  
+[출처](https://velog.io/@mandariin/JAVA%EB%A1%9C-input-txt%EB%A5%BC-%EC%9D%BD%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BC%80%EC%9D%B4%EC%8A%A4%EB%A5%BC-%ED%8E%B8%ED%95%98%EA%B2%8C-%EC%9D%BD%EC%96%B4%EB%B3%B4%EC%9E%90)  
 
 * BufferedReader 사용법 
 <pre><code>
