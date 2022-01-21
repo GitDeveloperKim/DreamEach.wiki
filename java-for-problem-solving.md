@@ -39,6 +39,13 @@ try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
 }
 </code></pre>
 
+* 파일로부터 input 받는 법 
+<pre><code> public static void main(String[] args) throws FileNotFoundException {
+    System.setIn(new FileInputStream("C:filePath.txt")); 
+}</pre></code>
+
+[출처](https://zereight.tistory.com/384)  
+
 * BufferedReader 사용법 
 <pre><code>
 BufferedReader br = new BufferedReader(new InputStreamReader(System.in)); //선언
