@@ -7,6 +7,7 @@
 - TBD
   
 ## 보이어 무어 
+- [개념](https://chanhuiseok.github.io/posts/algo-15/)
 - TBD
 
 ## 트라이 Trie
