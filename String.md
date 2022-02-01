@@ -12,6 +12,7 @@
 - TBD
 
 ## 트라이 Trie
+[c++](https://blog.naver.com/cocokelly1229/222059739350)  
 [백준 5052 전화번호 목록](https://www.acmicpc.net/problem/5052)  
 [백준 14725 개미굴](https://www.acmicpc.net/problem/14725)  
 
