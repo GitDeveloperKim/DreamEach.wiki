@@ -18,6 +18,7 @@ public static void bubble_sort () {
 삽입정렬 개념 [click](https://terms.naver.com/entry.nhn?docId=2270436&cid=51173&categoryId=51173)
 
 ## 계수 정렬 (Counting Sort) 
+- 가장 큰 데이터와 가장 작은 데이터의 차이가 100_0000 이하일때 사용 
 
 ## 병합 정렬 (Merge Sort) 
 <pre><code>
