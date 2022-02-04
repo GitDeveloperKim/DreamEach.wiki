@@ -62,50 +62,39 @@ public static void merge_sort (int start, int end) {
 ## 퀵 정렬 (Quick Sort)
 [개념](https://terms.naver.com/entry.naver?docId=2270444&cid=51173&categoryId=51173)
 <pre><code> // quick sort
-#include <stdio.h>
- 
-#define MAX_NUM 100
- 
-int input[MAX_NUM];
-int num;
- 
-void quickSort(int first, int last)
-{
-    int pivot;
-    int i;
-    int j;
-    int temp;
-     
-    if (first < last)
+    static void quickSort(int first, int last)
     {
-        pivot = first;
-        i = first;
-        j = last;
- 
-        while (i < j)
+        int temp;       
+        if (first < last)
         {
-            while (input[i] <= input[pivot] && i < last)
+            int pivot = first;
+            int i = first;
+            int j = last;
+ 
+            while (i < j)
             {
-                i++;
+                while (input[i] <= input[pivot] && i < last)
+                {
+                    i++;
+                }
+                while (input[j] > input[pivot])
+                {
+                    j--;
+                }
+                if (i < j)
+                {
+                    temp = input[i];
+                    input[i] = input[j];
+                    input[j] = temp;
+                }
             }
-            while (input[j] > input[pivot])
-            {
-                j--;
-            }
-            if (i < j)
-            {
-                temp = input[i];
-                input[i] = input[j];
-                input[j] = temp;
-            }
+ 
+            temp = input[pivot];
+            input[pivot] = input[j];
+            input[j] = temp;
+ 
+            quickSort(first, j - 1);
+            quickSort(j + 1, last);
         }
- 
-        temp = input[pivot];
-        input[pivot] = input[j];
-        input[j] = temp;
- 
-        quickSort(first, j - 1);
-        quickSort(j + 1, last);
     }
-}
 </code></pre>
