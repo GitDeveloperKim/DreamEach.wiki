@@ -47,8 +47,8 @@ public class Test {
 * 참고 [click](https://eskeptor.tistory.com/98)
 
 ### 힙 (Heap) + 우선순위 큐(Priority Queue)
-힙이란? [click](https://gmlwjd9405.github.io/2018/05/10/data-structure-heap.html)
-
+- 힙이란? [click](https://gmlwjd9405.github.io/2018/05/10/data-structure-heap.html)
+  
 ### 셋 (SET)
 * HashSet
 - 중복된 값을 허용하지 않는다
