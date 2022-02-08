@@ -75,7 +75,9 @@ private static int upperBound(List<Integer> data, int target) {
 </code></pre>
 
 ### 파라매트릭 서치
-
+- 최적화 문제를 결정 문제로 바꾸어 푸는것
+- 최적화 문제란 문제의 상황을 만족하는 특정 변수의 최소값, 최대값을 구하는 문제 
+- 예) 범위 내에서 조건을 만족하는 가장 큰 값을 찾으라는 최적화 문제라면 이분탐색으로 결정 문제를 해결하면서 범위를 좁혀갈 수 있음
 
 ### 문제 풀이
 [백준2805 나무자르기](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon2805/Main.java)
