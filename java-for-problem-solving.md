@@ -116,6 +116,7 @@ while ((str=br.readLine()) != null && str.length() != 0) {
 ## 자바 Stream (map, sorted, toArray)
 * [reference](https://beomseok95.tistory.com/218)
 * [reference](https://coding-factory.tistory.com/574)
+* [백준2805 나무자르기](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon2805/Main.java)
 <pre><code>
 BufferedReader br = new BufferedReader (new InputStreamReader(System.in));
 		
