@@ -11,7 +11,7 @@
 * 부모노드 : N
 * 자식 노드 : Nx2, Nx2+1
 * 자식 노드 -> 부모노드 : N/2
-* 필요한 노드의 개수 2^(h+1) -1 or 보통 4*N이면 커버 가능 (종만북) 
+* 필요한 노드의 개수 2^(h+1) +1 or 보통 4*N이면 커버 가능 (종만북) 
 * 트리의 높이 logN
 * 문제풀이
 - [백준 10815](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/binarysearch/baekjoon10815/Main.java)
