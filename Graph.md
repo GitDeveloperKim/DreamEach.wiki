@@ -54,6 +54,12 @@ for (int i = 0; i < M; i++) {
 }
 </code></pre>
 
+<pre><code> // 한 정점에 붙어있는 인접 행렬 순회할때 참조
+for (int[] next : g.get(cur)) { // 간단하게 나타낼수있다 
+    // next ....
+}
+</code></pre>
+
 ## 위상정렬 (Topological Sort) -> O(V+E)
 * 순환하지 않는 방향그래프에서 사용 (DAG: Direct Acyclic Graph)
 * 여러가지 답이 존재 
