@@ -29,6 +29,7 @@
 -> dp[i][j] = max(dp[i][j-1], dp[i][j-w[i]]+value[i]) // i번째 보석을 안쓰는 경우와 이전 값에 i번째 보석을 추가하는 것 비교  
 [click](https://gsmesie692.tistory.com/113)  
 [click](https://talistal.tistory.com/549)  
+
 <pre><code>
 import java.util.Scanner;
 
@@ -62,6 +63,12 @@ public class Main {
 	}
 }
 </code></pre>
+|dp[i][j]|dp[][1]|dp[][2]|dp[][3]|dp[][4]|dp[][5]|dp[][6]|dp[][7]|
+|----|---|---|---|---|---|---|---|
+|1|2|3|4|5|6|7|8|
+|1|2|3|4|5|6|7|8|
+|1|2|3|4|5|6|7|8|
+|1|2|3|4|5|6|7|8|
 
 ### LIS (long increasing subsequence)
 * [lis의 길이를 구하는 3가지 방법](https://shoark7.github.io/programming/algorithm/3-LIS-algorithms)
