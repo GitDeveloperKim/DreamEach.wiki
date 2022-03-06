@@ -31,8 +31,7 @@
 [click](https://gsmesie692.tistory.com/113)  
 [click](https://talistal.tistory.com/549)  
 
-<pre><code>
-import java.util.Scanner;
+<pre><code>import java.util.Scanner;
 
 public class Main {
 	public static int N,K;
