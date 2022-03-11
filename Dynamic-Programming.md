@@ -51,9 +51,9 @@ public class Main {
 		}
 				
 		for (int i = 1; i <= N; i++) {
-			for (int j = 1; j <= K; j++){
+			for (int j = 1; j <= K; j++) {
 				if (j-w[i] >= 0) {
-					d[i][j] = Math.max(d[i-1][j],d[i-1][j-w[i]] + v[i]);					
+					d[i][j] = Math.max(d[i-1][j],d[i-1][j-w[i]] + v[i]);
 				} else {
 					d[i][j] = d[i-1][j];
 				}
