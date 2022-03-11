@@ -63,6 +63,7 @@ public class Main {
 	}
 }
 </code></pre>
+[평범한배낭_백준12865](https://github.com/GitDeveloperKim/DreamEach/blob/master/DreamEach/src/dp/baekjoon12865/Main.java)  
 |dp[i][j] (무게/값)|dp[][1]|dp[][2]|dp[][3]|dp[][4]|dp[][5]|dp[][6]|dp[][7]|
 |-----|---|---|---|---|---|---|---|
 |1번보석 (6/13)|0|0|0|0|0|13|13|
