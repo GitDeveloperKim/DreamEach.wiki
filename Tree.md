@@ -301,3 +301,6 @@ dp는 보통 선형으로 이루어진 공간에서 이루어졌지만, 트리�
 [click](https://acm-iupc.tistory.com/entry/%ED%8A%B8%EB%A6%AC%EC%99%80-dp)  
 [click](https://justicehui.github.io/hard-algorithm/2019/01/18/treeDP/)  
 [click](https://chanhuiseok.github.io/posts/algo-56/)
+
+* 허프만 트리 
+[click](https://www.techiedelight.com/ko/huffman-coding/)  
